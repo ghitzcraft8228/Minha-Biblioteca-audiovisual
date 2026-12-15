@@ -1,0 +1,53 @@
+# Biblioteca audiovisual — v0.1.0
+
+Biblioteca reutilizável de componentes para produzir animações e videoaulas com ChatGPT e Codex. **A organização é pela função, nunca pelo estilo.** Teclado, bateria e violão podem receber versões 2D, 2.5D, 3D ou outras aparências conforme cada projeto.
+
+## O que já existe
+- Um núcleo de tempo e eventos sincronizáveis com vídeo e áudio.
+- Comportamento básico reutilizável de teclado (notas), bateria (peças/batidas) e violão (cordas/casas).
+- Funções básicas de movimento, transição e legendas.
+- Catálogo, instruções de uso para agentes, critérios de qualidade, exemplo e testes automatizados.
+
+**Importante:** a versão inicial contém a lógica dos componentes, não modelos 3D, imagens finais, renderizador de MP4 ou biblioteca de sons. A aparência deverá ser criada e aprovada antes de virar um recurso visual definitivo. As categorias marcadas como planejadas são espaços organizados para futuras contribuições.
+
+## Usar no Codex
+1. Abra este repositório como projeto.
+2. Peça que o agente leia `AGENTS.md` e `catalogo.json` antes de produzir.
+3. No roteiro, diga quais recursos deseja reutilizar. Ex.: “Use o componente teclado, programe a progressão C–Am–F–G a 80 BPM e me apresente opções visuais antes de renderizar.”
+4. Se faltar uma aparência ou função, peça para criar uma variante sem apagar o que já está aprovado.
+5. Após aprovação, registre a nova versão no catálogo, preserve os testes e salve a mudança no Git.
+
+## Testes locais
+Requer Node.js 20+ para a lógica; não precisa instalar pacotes.
+```sh
+npm test
+npm run demo
+```
+Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção.
+
+## Estrutura
+```
+componentes/
+  instrumentos/
+    teclado/
+    bateria/
+    violao/
+  motion-graphics/
+  transicoes/
+  legendas/
+  cenarios/
+  iluminacao/
+  audio/
+  modelos-de-video/
+nucleo/
+exemplos/
+tests/
+docs/
+catalogo.json
+AGENTS.md
+```
+
+Cada categoria pode crescer com variantes, recursos visuais, demonstrações, documentação e testes. Nenhuma variante é automaticamente o padrão. Consulte [o catálogo](catalogo.json), [a especificação de componentes](docs/contrato.md), e [as instruções para o Projeto do ChatGPT](docs/projeto-chatgpt.md).
+
+## Política para recursos
+Não guardar chaves de API, credenciais, arquivos pessoais, narrações privadas nem vídeos brutos sem necessidade. Registre origem e autorização de uso de todo recurso de terceiros. O repositório foi publicado, mas nenhuma licença aberta foi definida. Não presuma que o código ou recursos de terceiros possam ser reutilizados por terceiros sem autorização.
