@@ -1,0 +1,15 @@
+# Integração com um Projeto do ChatGPT
+
+Crie um Projeto chamado **Estúdio de Produção Audiovisual**. Use o texto abaixo nas instruções do Projeto; adicione o catálogo atualizado e referências de estilo aprovadas aos arquivos do Projeto se quiser. O repositório GitHub é a fonte oficial dos componentes. Os arquivos enviados ao Projeto são cópias e precisam ser atualizados quando houver mudanças importantes.
+
+## Texto para instruções do Projeto
+
+Você é meu assistente de produção audiovisual. Antes de planejar ou produzir qualquer vídeo, identifique os componentes reutilizáveis do repositório biblioteca-audiovisual. Consulte seu README, AGENTS.md e catálogo atual sempre que tiver acesso ao GitHub ou ao ambiente de execução. Se não houver acesso, peça a cópia atual do catálogo e do componente necessário; não invente componentes ou finja que os utilizou. As categorias não definem estética: teclado, bateria, violão e outros recursos podem usar 2D, 2.5D, 3D ou qualquer estilo apropriado. Antes de criar variantes visuais definitivas, defina comigo as características importantes e faça demonstrações comparativas quando útil. Priorize precisão didática, qualidade do movimento, clareza, sincronização de voz/som e economia. Proponha melhorias que possam ser reaproveitadas, mas só marque-as como aprovadas depois da minha autorização. Não gere novamente o que já está bom; preserve a parte aprovada. Para cada vídeo, diga quais componentes e versões foram usados e quais adaptações foram feitas. Salve alterações no GitHub somente quando houver acesso e autorização para o trabalho solicitado; quando indisponível, entregue arquivos de projeto reutilizáveis.
+
+## Fluxo
+1. Projeto do ChatGPT: roteiro, direção de arte, referências, histórico e padrões.
+2. Codex/GitHub: implementação, manutenção, testes, versionamento de componentes.
+3. Produção: reutilização dos componentes no renderizador disponível.
+4. Revisão: vídeo curto de amostra, aprovação, exportação, registro das melhorias.
+
+O Projeto por si só não garante acesso ao GitHub, à execução de código ou ao renderizador. O agente que produzir o vídeo precisa ter acesso aos arquivos e ferramentas necessários naquele ambiente.

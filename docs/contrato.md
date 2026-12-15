@@ -1,0 +1,31 @@
+# Contrato dos componentes
+
+Os componentes têm uma lógica neutra e, futuramente, variantes visuais. Uma variante pode usar HTML/CSS, canvas, 3D, camadas 2D ou outra técnica; escolha no contexto do vídeo.
+
+## Tempo e eventos
+A unidade temporal é segundo. BPM converte batidas em segundos via `beatsToSeconds`. Eventos usam `start` (início em segundos) e `duration` (duração positiva). O intervalo é fechado no início e aberto no fim. Eventos sobrepostos podem ativar simultaneamente diferentes elementos.
+O renderizador consulta o estado no tempo t; ele não precisa acumular ticks e pode reproduzir a mesma animação em diferentes FPS.
+
+- Teclado: `notes: [{midi,start,duration}]`; número MIDI 0–127.
+- Bateria: `hits: [{piece,start,duration}]`; peças permitidas: kick, snare, hihat, open-hihat, tom-high, tom-mid, tom-low, crash, ride.
+- Violão: `events: [{string,fret,start,duration}]`; corda 1 é a mais aguda; 0 indica corda solta; afinação padrão E4 B3 G3 D3 A2 E2.
+- Legendas: `cues: [{text,start,duration}]`.
+A lógica apenas indica notas/peças ativas; representar pressionamento físico, batidas de baquetas, dedos ou som real exige uma variante visual/sonora apropriada.
+
+## Adicionar uma variante
+Coloque em `componentes/<categoria>/variantes/<nome>/` (instrumentos têm uma subpasta por instrumento). Inclua:
+- implementação e dependências; versões pinadas quando necessário;
+- demo, imagem/vídeo de preview quando houver;
+- parâmetros, limites, origem/licença dos assets, versão;
+- compatibilidade com o contrato de tempo;
+- status experimental, testado ou aprovado e evidência de revisão.
+
+Apenas após aprovação do responsável pela biblioteca, marque a variante como aprovada. Mantenha alterações reversíveis. Animações de projeto devem declarar a versão dos componentes utilizados.
+
+## Critérios de qualidade
+- conteúdo musical/didático correto e conferido;
+- nenhum elemento errado tocado/realçado; ritmo e duração coerentes;
+- visual legível no celular; sem sobreposição de texto/instrumento;
+- movimento com intenção, profundidade e acabamento quando adequados;
+- som e narração sincronizados, sem clipping, português brasileiro quando aplicável;
+- revisão de trechos críticos e arquivo final; não confundir teste unitário com teste visual.

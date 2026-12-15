@@ -1,0 +1,95 @@
+{
+  "versao": "0.1.0",
+  "componentes": [
+    {
+      "id": "instrumentos-teclado",
+      "nome": "Teclado",
+      "caminho": "componentes/instrumentos/teclado",
+      "status": "logica_testavel",
+      "descricao": "Notas MIDI e estados ativos, independente da aparência.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "instrumentos-bateria",
+      "nome": "Bateria",
+      "caminho": "componentes/instrumentos/bateria",
+      "status": "logica_testavel",
+      "descricao": "Eventos por peça e sincronização de batidas.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "instrumentos-violao",
+      "nome": "Violão",
+      "caminho": "componentes/instrumentos/violao",
+      "status": "logica_testavel",
+      "descricao": "Cordas, casas, afinação e notas ativas.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "motion-graphics",
+      "nome": "Motion graphics",
+      "caminho": "componentes/motion-graphics",
+      "status": "logica_testavel",
+      "descricao": "Progresso, interpolação e suavização de movimento.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "transicoes",
+      "nome": "Transições",
+      "caminho": "componentes/transicoes",
+      "status": "logica_testavel",
+      "descricao": "Dissolução cruzada com suavização.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "legendas",
+      "nome": "Legendas",
+      "caminho": "componentes/legendas",
+      "status": "logica_testavel",
+      "descricao": "Seleção de legendas em função do tempo.",
+      "versao": "0.1.0",
+      "variantes": []
+    },
+    {
+      "id": "cenarios",
+      "nome": "Cenários",
+      "caminho": "componentes/cenarios",
+      "status": "planejado",
+      "descricao": "Ambientes, layouts e referências reutilizáveis.",
+      "versao": null,
+      "variantes": []
+    },
+    {
+      "id": "iluminacao",
+      "nome": "Iluminação",
+      "caminho": "componentes/iluminacao",
+      "status": "planejado",
+      "descricao": "Configurações de luz, contraste e atmosfera.",
+      "versao": null,
+      "variantes": []
+    },
+    {
+      "id": "audio",
+      "nome": "Áudio",
+      "caminho": "componentes/audio",
+      "status": "planejado",
+      "descricao": "Efeitos, narração, trilhas e sincronização com licenças.",
+      "versao": null,
+      "variantes": []
+    },
+    {
+      "id": "modelos-de-video",
+      "nome": "Modelos de vídeo",
+      "caminho": "componentes/modelos-de-video",
+      "status": "planejado",
+      "descricao": "Estruturas de aula, abertura, desenvolvimento e encerramento.",
+      "versao": null,
+      "variantes": []
+    }
+  ]
+}

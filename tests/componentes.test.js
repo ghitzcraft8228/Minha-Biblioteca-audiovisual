@@ -1,0 +1,16 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { beatsToSeconds, activeEvents } from '../nucleo/tempo.js';
+import { keyboardState } from '../componentes/instrumentos/teclado/index.js';
+import { drumState } from '../componentes/instrumentos/bateria/index.js';
+import { fretNote,guitarState } from '../componentes/instrumentos/violao/index.js';
+import { easeInOut } from '../componentes/motion-graphics/index.js';
+import { crossfade } from '../componentes/transicoes/index.js';
+import { captionsAt } from '../componentes/legendas/index.js';
+test('converte BPM e rejeita valores inválidos',()=>{assert.equal(beatsToSeconds(4,120),2);assert.throws(()=>beatsToSeconds(1,0));});
+test('tempo respeita limite final sem duplicar eventos',()=>{let e={start:0,duration:1};assert.equal(activeEvents([e],0).length,1);assert.equal(activeEvents([e],1).length,0);assert.throws(()=>activeEvents([{start:0,duration:0}],0));});
+test('teclado ativa C maior simultaneamente',()=>{let n=[60,64,67].map(midi=>({midi,start:0,duration:1}));assert.deepEqual(keyboardState(n,.5).map(x=>x.nome),['Dó','Mi','Sol']);assert.equal(keyboardState(n,1).length,0);assert.throws(()=>keyboardState([{midi:128,start:0,duration:1}],0));});
+test('bateria mantém peças independentes',()=>{const h=['kick','hihat'].map(piece=>({piece,start:0,duration:.1}));assert.deepEqual(drumState(h,.05),['kick','hihat']);assert.throws(()=>drumState([{piece:'invalid',start:0,duration:1}],0));});
+test('violão respeita afinação e conflitos',()=>{assert.equal(fretNote(5,3).nome,'Dó');assert.equal(fretNote(1,0).midi,64);assert.throws(()=>guitarState([{string:1,fret:0,start:0,duration:1},{string:1,fret:3,start:0,duration:1}],0));});
+test('easing é limitado e transição mantém soma 1',()=>{assert.equal(easeInOut(.5),.5);assert.deepEqual(crossfade(0,0,2),{outgoing:1,incoming:0});assert.deepEqual(crossfade(2,0,2),{outgoing:0,incoming:1});});
+test('legendas respeitam tempo',()=>{const c=[{text:'Olá',start:1,duration:2}];assert.deepEqual(captionsAt(c,1),['Olá']);assert.deepEqual(captionsAt(c,3),[]);});

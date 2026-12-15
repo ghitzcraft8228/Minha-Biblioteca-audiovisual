@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+renders/
+exports/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.DS_Store
