@@ -1,0 +1,141 @@
+<meta charset="utf-8" /><style>
+  @font-face {
+    font-family: Bravura;
+    src: url(node_modules/@coderline/alphatab/dist/font/Bravura.woff2);
+  }
+  .at {
+    font-family: Bravura;
+    font-size: 34px;
+  }
+  body {
+    margin: 0;
+    background: #fff9ef;
+  }
+  #box {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  svg {
+    display: block;
+  }
+</style>
+<div id="box"></div>
+<script src="node_modules/vexflow/build/cjs/vexflow.js"></script>
+<script src="node_modules/svguitar/dist/svguitar.umd.js"></script>
+<script>
+  async function init(b, i, svg) {
+    const V = VexFlow,
+      box = document.querySelector("#box");
+    box.innerHTML = "";
+    box.style.width = "350px";
+    const fingers = b.frets
+      .map((f, k) => [6 - k, f == null ? "x" : f])
+      .filter(([s, f]) => i % 4 !== 3 || f !== 1);
+    new svguitar.SVGuitarChord("#box")
+      .configure({
+        frets: 4,
+        showFretMarkers: false,
+        color: "#19233b",
+        fingerColor: "#6746bc",
+        strokeWidth: 1.4,
+        sidePadding: 0.14,
+        strings: 6,
+        showWarnings: false,
+        tunings: ["E", "A", "D", "G", "B", "E"],
+      })
+      .chord({
+        fingers,
+        barres: i % 4 === 3 ? [{ fromString: 6, toString: 1, fret: 1 }] : [],
+      })
+      .draw();
+  }
+  async function staff(b) {
+    const V = VexFlow,
+      box = document.querySelector("#box");
+    box.innerHTML = "";
+    box.style.width = "520px";
+    await document.fonts.ready;
+    let r = new V.Renderer(box, V.Renderer.Backends.SVG);
+    r.resize(520, 178);
+    let ctx = r.getContext(),
+      st = new V.Stave(8, 38, 500);
+    st.addClef("treble").addTimeSignature("4/4").setContext(ctx).draw();
+    let ns = b.notes.map(
+      (n) =>
+        new V.StaveNote({
+          keys: ["c d ef g a b"[n.m % 12] + "/" + Math.floor(n.m / 12)],
+          duration: b.notes.length === 4 ? "q" : "8",
+          stemDirection: 1,
+        }),
+    );
+    let beams =
+      ns.length === 8
+        ? [new V.Beam(ns.slice(0, 4)), new V.Beam(ns.slice(4))]
+        : [];
+    V.Formatter.FormatAndDraw(ctx, st, ns);
+    beams.forEach((v) => v.setContext(ctx).draw());
+    return ns.map((n) => [n.getAbsoluteX() + 6, n.getYs()[0]]);
+  }
+  async function tab(svg, b) {
+    box.innerHTML = svg;
+    box.style.width = "450px";
+    let el = box.querySelectorAll("svg")[1];
+    box.replaceChildren(el);
+    await document.fonts.load("34px Bravura");
+    const coords = b.notes.map((n, j) => {
+      let a = el.querySelector(".b" + j + " text").getBBox();
+      return [a.x + a.width / 2, a.y + a.height / 2];
+    });
+    return coords;
+  }
+</script>
+<style>
+  #box {
+    top: 90px;
+  }
+  button,
+  select {
+    padding: 9px;
+    margin: 4px;
+  }
+  body {
+    font: 16px sans-serif;
+  }
+</style>
+<select aria-label="Compasso"></select>
+<button>VexFlow</button><button>alphaTab</button><button>SVGuitar</button>
+<script>
+  const select = document.querySelector("select");
+  let current = 0;
+  async function show() {
+    const i = +select.value,
+      b = data[i];
+    if (current === 0) await staff(b);
+    if (current === 1) await tab(await (await fetch(i + ".svg")).text(), b);
+    if (current === 2) await init(b, i);
+  }
+  let data;
+  fetch("bars.json")
+    .then((r) => r.json())
+    .then(async (bars) => {
+      data = bars;
+      bars.forEach((b, i) =>
+        select.add(
+          new Option(
+            i + 1 + " • " + b.ch + " • " + b.notes.length + " notas",
+            i,
+          ),
+        ),
+      );
+      select.onchange = show;
+      document.querySelectorAll("button").forEach(
+        (btn, j) =>
+          (btn.onclick = () => {
+            current = j;
+            show();
+          }),
+      );
+      await show();
+    });
+</script>

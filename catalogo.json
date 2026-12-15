@@ -107,7 +107,7 @@
       "repositorio": "https://github.com/remotion-dev/remotion",
       "uso": "Criar modelos de vídeo em React para repetir uma aula com outras cifras, tempos e exemplos.",
       "licenca": "Licença própria. Conferir elegibilidade em https://www.remotion.dev/pricing antes de produzir.",
-      "status": "a_testar"
+      "status": "demonstracao_realizada"
     },
     {
       "nome": "Motion Canvas",
@@ -129,6 +129,33 @@
       "uso": "Compor cenas HTML, transições e legendas em uma linha do tempo. Preferir renderização local.",
       "licenca": "Apache-2.0 para o código aberto. Serviços do Studio têm condições próprias.",
       "status": "demonstracao_realizada"
+    },
+    {
+      "nome": "VexFlow",
+      "repositorio": "https://github.com/vexflow/vexflow",
+      "uso": "Ensinar leitura rítmica e alturas na pauta.",
+      "licenca": "MIT",
+      "versao_testada": "5.11.0",
+      "status": "demonstracao_realizada",
+      "exemplo": "exemplos/leitura-violao"
+    },
+    {
+      "nome": "alphaTab",
+      "repositorio": "https://github.com/CoderLine/alphaTab",
+      "uso": "Sincronizar tablatura com o som e destacar cordas e casas.",
+      "licenca": "MPL-2.0",
+      "versao_testada": "1.9.0",
+      "status": "demonstracao_realizada",
+      "exemplo": "exemplos/leitura-violao"
+    },
+    {
+      "nome": "SVGuitar",
+      "repositorio": "https://github.com/omnibrain/svguitar",
+      "uso": "Mostrar posições de acordes, cordas soltas e pestanas.",
+      "licenca": "MIT",
+      "versao_testada": "2.11.1",
+      "status": "demonstracao_realizada",
+      "exemplo": "exemplos/leitura-violao"
     }
   ]
 }

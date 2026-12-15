@@ -17,3 +17,6 @@
 - Antes do storyboard, consulte `ferramentas_externas` em `catalogo.json`. Escolha por cena e reutilize os componentes locais compatíveis. Uma entrada no catálogo não implica instalação ou aprovação.
 - Considere Remotion para modelos em React, Motion Canvas para explicações animadas, MIDIVisualizer para execução ao piano e HyperFrames para composição e edição. Combine apenas quando houver benefício didático.
 - Para uma ferramenta ainda sem teste, valide uma cena curta antes da produção completa. Confira a licença vigente e informe quais ferramentas foram de fato usadas. Não contrate planos nem consuma créditos pagos sem autorização.
+
+- No curso de acompanhamento ao piano, priorize Remotion para explicações e como referência visual do teclado. Use MIDIVisualizer para músicas completas ou trechos para tocar junto. Motion Canvas segue disponível como alternativa.
+- Para violão, consulte exemplos/leitura-violao. Considere VexFlow para a pauta, alphaTab para a tablatura e SVGuitar para diagramas de acordes.
