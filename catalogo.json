@@ -100,5 +100,35 @@
       "versao": null,
       "variantes": []
     }
+  ],
+  "ferramentas_externas": [
+    {
+      "nome": "Remotion",
+      "repositorio": "https://github.com/remotion-dev/remotion",
+      "uso": "Criar modelos de vídeo em React para repetir uma aula com outras cifras, tempos e exemplos.",
+      "licenca": "Licença própria. Conferir elegibilidade em https://www.remotion.dev/pricing antes de produzir.",
+      "status": "a_testar"
+    },
+    {
+      "nome": "Motion Canvas",
+      "repositorio": "https://github.com/motion-canvas/motion-canvas",
+      "uso": "Animar raciocínios musicais, como a transformação de acordes em arpejos.",
+      "licenca": "MIT",
+      "status": "demonstracao_realizada"
+    },
+    {
+      "nome": "MIDIVisualizer",
+      "repositorio": "https://github.com/kosua20/MIDIVisualizer",
+      "uso": "Demonstrar execução ao piano com barras de duração, cores por mão e partículas a partir de MIDI.",
+      "licenca": "MIT",
+      "status": "demonstracao_realizada"
+    },
+    {
+      "nome": "HyperFrames",
+      "repositorio": "https://github.com/heygen-com/hyperframes",
+      "uso": "Compor cenas HTML, transições e legendas em uma linha do tempo. Preferir renderização local.",
+      "licenca": "Apache-2.0 para o código aberto. Serviços do Studio têm condições próprias.",
+      "status": "demonstracao_realizada"
+    }
   ]
 }

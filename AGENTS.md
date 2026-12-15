@@ -11,3 +11,9 @@
 - Não promover visual ou mudança de comportamento a “aprovado” sem aprovação explícita do responsável pela biblioteca. Protótipos ficam marcados como experimentais e não substituem versões já aprovadas.
 - Todo novo componente deve ter README, configuração de exemplo, testes quando aplicáveis, descrição de variantes, origem dos assets e atualização do catálogo. Mantenha o repositório livre de segredos e exports pesados.
 - Teste a lógica antes de concluir; para um vídeo, confira enquadramento, legibilidade, sincronização, continuidade, ensino e áudio na exportação final.
+
+## Seleção de ferramentas para vídeos
+
+- Antes do storyboard, consulte `ferramentas_externas` em `catalogo.json`. Escolha por cena e reutilize os componentes locais compatíveis. Uma entrada no catálogo não implica instalação ou aprovação.
+- Considere Remotion para modelos em React, Motion Canvas para explicações animadas, MIDIVisualizer para execução ao piano e HyperFrames para composição e edição. Combine apenas quando houver benefício didático.
+- Para uma ferramenta ainda sem teste, valide uma cena curta antes da produção completa. Confira a licença vigente e informe quais ferramentas foram de fato usadas. Não contrate planos nem consuma créditos pagos sem autorização.
