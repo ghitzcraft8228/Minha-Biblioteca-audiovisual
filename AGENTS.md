@@ -18,7 +18,8 @@
 - Considere Remotion para modelos em React, Motion Canvas para explicações animadas, MIDIVisualizer para execução ao piano e HyperFrames para composição e edição. Combine apenas quando houver benefício didático.
 - Para uma ferramenta ainda sem teste, valide uma cena curta antes da produção completa. Confira a licença vigente e informe quais ferramentas foram de fato usadas. Não contrate planos nem consuma créditos pagos sem autorização.
 
-- No curso de acompanhamento ao piano, priorize Remotion para explicações e como referência visual do teclado. Use MIDIVisualizer para músicas completas ou trechos para tocar junto. Motion Canvas segue disponível como alternativa.
+- No curso de acompanhamento ao piano, use Remotion para explicações conceituais, teclado ilustrativo e grades rítmicas. Nas demonstrações musicais, execução de trechos ou músicas completas e exercícios para tocar junto, use piano roll com notas caindo no estilo MIDIVisualizer, preferencialmente com MIDIVisualizer. Sincronize barras, duração real das notas, áudio e teclas; mão esquerda verde, direita roxa, melodia de referência laranja quando separada. Motion Canvas segue disponível como alternativa para explicações.
+- Antes de produzir cada aula de piano baseada em repertório, localize uma partitura confiável e legalmente utilizável, registre a fonte e confira melodia, métrica, ritmo, anacruse e compatibilidade com a cifra. Documente transposição ou simplificação. Se não conseguir validar a partitura, informe a pendência e não invente a transcrição.
 - Para violão, consulte exemplos/leitura-violao. Considere VexFlow para a pauta, alphaTab para a tablatura e SVGuitar para diagramas de acordes.
 
 ## Avaliação de cada vídeo
