@@ -16,6 +16,14 @@
           "status": "experimental",
           "caminho": "componentes/instrumentos/teclado/variantes/notas-caindo",
           "demo": "componentes/instrumentos/teclado/variantes/notas-caindo/demo.html"
+        },
+        {
+          "id": "rolagem-por-mao",
+          "nome": "Rolagem por mão e guia separada",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "caminho": "componentes/instrumentos/teclado/variantes/rolagem-por-mao",
+          "demo": "componentes/instrumentos/teclado/variantes/rolagem-por-mao/exemplo.js"
         }
       ]
     },
