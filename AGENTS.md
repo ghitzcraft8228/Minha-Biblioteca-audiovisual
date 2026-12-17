@@ -20,3 +20,11 @@
 
 - No curso de acompanhamento ao piano, priorize Remotion para explicações e como referência visual do teclado. Use MIDIVisualizer para músicas completas ou trechos para tocar junto. Motion Canvas segue disponível como alternativa.
 - Para violão, consulte exemplos/leitura-violao. Considere VexFlow para a pauta, alphaTab para a tablatura e SVGuitar para diagramas de acordes.
+
+## Avaliação de cada vídeo
+
+1. Antes do roteiro, consulte avaliacoes/historico.json. Aplique as decisões mais recentes do curso e da variante correspondente. O pedido atual tem prioridade. Não transfira preferências entre cursos sem indicação explícita.
+2. Ao concluir, salve os novos componentes reutilizáveis como experimentais, com testes, documentação e catálogo conforme docs/contrato.md. Preserve versões anteriores e exclua mídias privadas e dados específicos da aula.
+3. Na própria entrega, liste brevemente os componentes e versões usados e pergunte “O que você quer manter, mudar ou descartar?”. Aceite uma resposta livre. Em revisões, destaque as mudanças. Não condicione a entrega à resposta.
+4. Ao receber a avaliação, atualize avaliacoes/historico.json conforme avaliacoes/README.md na mesma conversa. Registre preferências e correções por curso. Aprovar o vídeo inteiro não aprova automaticamente suas partes. Só promova uma variante no catálogo quando houver aprovação explícita dessa versão para reutilização.
+5. Verifique a gravação e informe o commit. Sem acesso, peça a avaliação normalmente e entregue o registro pendente sem afirmar que foi salvo.
