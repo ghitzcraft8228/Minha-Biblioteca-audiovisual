@@ -62,7 +62,15 @@
       "status": "logica_testavel",
       "descricao": "Seleção de legendas em função do tempo.",
       "versao": "0.1.0",
-      "variantes": []
+      "variantes": [
+        {
+          "id": "whisper",
+          "nome": "Transcrição local com Whisper",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "caminho": "componentes/legendas/variantes/whisper"
+        }
+      ]
     },
     {
       "id": "cenarios",
@@ -156,6 +164,15 @@
       "versao_testada": "2.11.1",
       "status": "demonstracao_realizada",
       "exemplo": "exemplos/leitura-violao"
+    },
+    {
+      "nome": "faster-whisper",
+      "repositorio": "https://github.com/SYSTRAN/faster-whisper",
+      "uso": "Transcrever a narração final e revisar os tempos de legendas e palavras antes de animar.",
+      "licenca": "MIT",
+      "versao_testada": "1.2.1",
+      "status": "experimental",
+      "exemplo": "componentes/legendas/variantes/whisper"
     }
   ]
 }

@@ -51,3 +51,6 @@ Cada categoria pode crescer com variantes, recursos visuais, demonstrações, do
 
 ## Política para recursos
 Não guardar chaves de API, credenciais, arquivos pessoais, narrações privadas nem vídeos brutos sem necessidade. Registre origem e autorização de uso de todo recurso de terceiros. O repositório foi publicado, mas nenhuma licença aberta foi definida. Não presuma que o código ou recursos de terceiros possam ser reutilizados por terceiros sem autorização.
+
+## Transcrição local
+A variante experimental [Whisper](componentes/legendas/variantes/whisper) gera SRT e JSON com tempos por palavra a partir da narração final. Requer Python e instalação opcional. Revise o texto e os tempos antes de renderizar.
