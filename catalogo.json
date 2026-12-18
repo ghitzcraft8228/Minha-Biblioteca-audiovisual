@@ -152,7 +152,12 @@
       "status": "planejado",
       "descricao": "Estruturas de aula, abertura, desenvolvimento e encerramento.",
       "versao": null,
-      "variantes": []
+      "variantes": [],
+      "documentacao_didatica": "docs/animacao-didatica.md",
+      "exemplos_didaticos": [
+        "exemplos/animacao-didatica/filtro.html",
+        "exemplos/animacao-didatica/revelacao.html"
+      ]
     },
     {
       "id": "direcao-de-arte",

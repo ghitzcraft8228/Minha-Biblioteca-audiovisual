@@ -143,6 +143,23 @@
           "preferencia": "Alinhar movimentos à gravação definitiva e respeitar o tempo de assimilação, sem duração fixa nem preenchimento obrigatório de silêncios."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Aprovação dos princípios da aula de animação aplicada ao ensino, com ressalva explícita contra engessar a criação ou aplicar técnicas onde não deveriam ser usadas.",
+      "componentes": [
+        {
+          "id": "modelos-de-video",
+          "variante": null,
+          "versao": null,
+          "decisao": "aprovado",
+          "ajuste": "Aplicação contextual e opcional; não transformar a heurística em roteiro obrigatório.",
+          "preferencia": "Demonstração de conceitos abstratos, metáforas visuais que representem mecanismos, revelação progressiva quando útil e redução da sobrecarga sem ocultar informação necessária. Preferir alternativa simples se produzir o mesmo entendimento."
+        }
+      ]
     }
   ]
 }

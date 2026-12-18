@@ -23,7 +23,7 @@ Coloque em `componentes/<categoria>/variantes/<nome>/` (instrumentos têm uma su
 Apenas após aprovação do responsável pela biblioteca, marque a variante como aprovada. Mantenha alterações reversíveis. Animações de projeto devem declarar a versão dos componentes utilizados.
 
 ## Critérios de qualidade
-- conteúdo musical/didático correto e conferido;
+- conteúdo musical/didático correto e conferido; seleção contextual de técnicas que ajudem a compreensão, sem forçar metáforas ou etapas; consulte [Animação aplicada ao ensino](animacao-didatica.md);
 - nenhum elemento errado tocado/realçado; ritmo e duração coerentes;
 - visual legível no celular; sem sobreposição de texto/instrumento;
 - hierarquia visual, espaços de respiro, contraste de texto, tipografia e consistência de cores/papéis entre cenas; consulte [Direção de arte](direcao-de-arte.md);

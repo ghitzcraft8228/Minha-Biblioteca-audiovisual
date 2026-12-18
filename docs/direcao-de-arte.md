@@ -38,3 +38,5 @@ Padrões de qualidade aprovados para orientar projetos sem exigir um estilo úni
 4. Na entrega: verificar a consistência entre cenas, som e tempo, e mostrar as opções de aprimoramento concretas na revisão. Não declare aprovação estética somente por testes de código.
 
 Consulte o [perfil de exemplo de piano](../componentes/direcao-de-arte/perfil-piano.json), a [demonstração de composição](../exemplos/direcao-de-arte/composicao.html) e a [demonstração de acabamento](../exemplos/direcao-de-arte/acabamento.html). As demonstrações são esquemas didáticos independentes dos modelos reais. Não substituem as variantes de instrumentos aprovadas.
+
+Para decidir quando a imagem deve demonstrar um mecanismo, usar uma metáfora ou revelar informações em etapas, consulte o [repertório de animação aplicada ao ensino](animacao-didatica.md). Escolha técnicas conforme a dificuldade e o benefício didático, sem impor uma sequência a cada cena.

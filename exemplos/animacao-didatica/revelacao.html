@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revelação progressiva — campo harmônico</title>
+<style>
+:root{color-scheme:light dark;--background:light-dark(#fff,#15191f);--foreground:light-dark(#182235,#e5eaf0);--card:light-dark(#fff,#232a34);--card-foreground:var(--foreground);--muted:light-dark(#edf1f6,#26313d);--muted-foreground:light-dark(#586575,#b3bdcc);--accent:light-dark(#e3e8ef,#344354);--border:light-dark(#bdc9d7,#47566a);--primary:light-dark(#263c58,#d9e4f1);--primary-foreground:light-dark(#fff,#192334);--viz-series-1:light-dark(#126957,#65deb4)}
+body{margin:0 auto;max-width:740px;padding:20px;font:14px system-ui,sans-serif;background:var(--background);color:var(--foreground)}
+h1{font-size:20px;font-weight:600;margin:0 0 16px}
+button{font:inherit;cursor:pointer;padding:10px 14px;border-radius:6px;border:1px solid var(--border);color:var(--foreground);background:var(--card);min-height:44px}
+button:disabled{opacity:.45;cursor:default}.btn-primary{background:var(--primary);color:var(--primary-foreground)}
+.text-small{font-size:12px}.text-muted{color:var(--muted-foreground)}
+</style>
+</head>
+<body>
+<h1>Revelação progressiva — campo harmônico</h1>
+<div id="revelacao-progressiva">
+  <style>
+    #revelacao-progressiva{display:grid;gap:12px}
+    #revelacao-progressiva .example{display:grid;gap:7px}
+    #revelacao-progressiva .stage{background:var(--muted);color:var(--foreground);padding:12px;border-radius:7px;display:grid;gap:10px;min-width:0}
+    #revelacao-progressiva .title{font-weight:500}
+    #revelacao-progressiva .matrix{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;align-items:center}
+    #revelacao-progressiva .column{min-width:0;display:grid;gap:3px;text-align:center}
+    #revelacao-progressiva .note{color:var(--foreground);background:var(--card);border-radius:3px;min-width:0;padding:7px 0;text-align:center;font-size:12px}
+    #revelacao-progressiva .chord-name{font-weight:500;padding:2px 0;font-size:12px;color:var(--foreground)}
+    #revelacao-progressiva .controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    #revelacao-progressiva .controls .spacer{flex:1}
+    #revelacao-progressiva .notes{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+    #revelacao-progressiva .cardnote{padding:12px 0;background:var(--card);color:var(--card-foreground);border-radius:5px;text-align:center;min-width:0;transition:opacity .3s,color .3s,background .3s,transform .3s}
+    #revelacao-progressiva .cardnote.selected{background:color-mix(in srgb,var(--viz-series-1) 25%,var(--card));color:var(--card-foreground);transform:translateY(-2px)}
+    #revelacao-progressiva .cardnote.muted{opacity:.4}
+    #revelacao-progressiva .desc{min-height:39px}
+    #revelacao-progressiva .result{min-height:38px;text-align:center;display:flex;align-items:center;justify-content:center;font-weight:500}
+    #revelacao-progressiva .guided{min-height:170px}
+    #revelacao-progressiva .narrative{min-height:24px}
+    #revelacao-progressiva .hint{color:var(--muted-foreground)}
+    #revelacao-progressiva .progress{display:flex;gap:3px;align-items:center}
+    #revelacao-progressiva .progress i{height:4px;flex:1;border-radius:3px;background:var(--border)}
+    #revelacao-progressiva .progress i.done{background:var(--viz-series-1)}
+    #revelacao-progressiva [hidden]{display:none!important}
+  </style>
+  <div class="example">
+    <div class="title">Tudo de uma vez</div>
+    <div class="stage">
+      <div>Escala de Dó maior → empilhar terças → campo harmônico</div>
+      <div class="matrix" data-full></div>
+      <div class="text-small">Use cada nota da escala como fundamental. Pule uma nota para encontrar a terça e outra para encontrar a quinta.</div>
+    </div>
+  </div>
+  <hr>
+  <div class="example">
+    <div class="title">Revelação progressiva</div>
+    <div class="stage guided">
+      <div class="desc" data-text></div>
+      <div class="notes" data-notes></div>
+      <div class="matrix" data-final hidden></div>
+      <div class="result" data-result></div>
+      <div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="controls">
+      <button class="btn" data-prev type="button">← Voltar</button>
+      <span class="spacer"></span>
+      <span class="text-small text-muted" data-step>1 de 4</span>
+      <button class="btn btn-primary" data-next type="button">Próximo →</button>
+    </div>
+  </div>
+  <script>
+  (()=>{
+    const root=document.getElementById('revelacao-progressiva');
+    const scale=['Dó','Ré','Mi','Fá','Sol','Lá','Si'];
+    const symbols=['C','Dm','Em','F','G','Am','B°'];
+    const full=root.querySelector('[data-full]'),final=root.querySelector('[data-final]'),notes=root.querySelector('[data-notes]');
+    function matrix(container){
+      symbols.forEach((symbol,i)=>{
+        const col=document.createElement('div');col.className='column';
+        for(const offset of [4,2,0]){const n=document.createElement('div');n.className='note';n.textContent=scale[(i+offset)%7];col.append(n);}
+        const tag=document.createElement('div');tag.className='chord-name';tag.textContent=symbol;col.append(tag);container.append(col);
+      });
+    }
+    matrix(full);matrix(final);
+    scale.forEach(n=>{const el=document.createElement('div');el.className='cardnote';el.textContent=n;notes.append(el);});
+    const stages=[
+      {desc:'Primeiro, reconheça as sete notas da escala de Dó maior.',indices:[],result:'Essas notas são nossa matéria-prima.'},
+      {desc:'Começando em Dó, selecione uma nota sim, outra não.',indices:[0,2,4],result:'Dó + Mi + Sol = C (Dó maior)'},
+      {desc:'Agora comece em Ré. Repita a mesma regra, sem mudar de escala.',indices:[1,3,5],result:'Ré + Fá + Lá = Dm (Ré menor)'},
+      {desc:'Repita o processo a partir de cada uma das sete notas da escala.',indices:[],result:'C · Dm · Em · F · G · Am · B°'}
+    ];
+    let step=0;
+    function show(){
+      const s=stages[step];
+      root.querySelector('[data-text]').textContent=s.desc;
+      root.querySelector('[data-result]').textContent=s.result;
+      root.querySelector('[data-step]').textContent=(step+1)+' de '+stages.length;
+      notes.hidden=step===3;final.hidden=step!==3;
+      [...notes.children].forEach((n,i)=>{
+        n.classList.toggle('selected',s.indices.includes(i));
+        n.classList.toggle('muted',s.indices.length>0&&!s.indices.includes(i));
+      });
+      root.querySelectorAll('.progress i').forEach((n,i)=>n.classList.toggle('done',i<=step));
+      root.querySelector('[data-prev]').disabled=step===0;
+      root.querySelector('[data-next]').textContent=step===3?'↻ Recomeçar':'Próximo →';
+    }
+    root.querySelector('[data-prev]').onclick=()=>{step=Math.max(0,step-1);show();};
+    root.querySelector('[data-next]').onclick=()=>{step=(step+1)%stages.length;show();};
+    show();
+  })();
+  </script>
+</div>
+
+</body>
+</html>
