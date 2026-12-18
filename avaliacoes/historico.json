@@ -1,4 +1,22 @@
 {
   "versao": 1,
-  "avaliacoes": []
+  "avaliacoes": [
+    {
+      "data": "2026-12-18",
+      "curso": "violao",
+      "video": "Arpejos",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Conjunto aprovado para reutilização no curso de violão.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "arpejos",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": null,
+          "preferencia": "Mostrar posições futuras no braço e antecipar a próxima nota com marcador branco e rastro curto."
+        }
+      ]
+    }
+  ]
 }

@@ -43,7 +43,16 @@
       "status": "logica_testavel",
       "descricao": "Cordas, casas, afinação e notas ativas.",
       "versao": "0.1.0",
-      "variantes": []
+      "variantes": [
+        {
+          "id": "arpejos",
+          "nome": "Arpejos com antecipação",
+          "versao": "0.1.0",
+          "status": "aprovado",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/arpejos"
+        }
+      ]
     },
     {
       "id": "motion-graphics",
