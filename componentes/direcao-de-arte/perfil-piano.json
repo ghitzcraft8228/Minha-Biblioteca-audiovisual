@@ -1,0 +1,69 @@
+{
+  "versao": "0.1.0",
+  "status": "exemplo",
+  "curso": "piano",
+  "descricao": "Exemplo adaptável de perfil funcional. As cores de mãos seguem a variante notas-caindo; o restante é ponto de partida, não acabamento aprovado.",
+  "semanticColors": {
+    "left": "#51edad",
+    "right": "#bd99ff",
+    "voice": "#ffa757"
+  },
+  "palette": {
+    "background": "#070b17",
+    "surface": "#112438",
+    "primaryText": "#f5f7fa",
+    "secondaryText": "#c5d0df",
+    "onHighlight": "#091523"
+  },
+  "typography": {
+    "family": "system-ui, sans-serif",
+    "titleWeight": 600,
+    "bodyWeight": 400,
+    "roles": [
+      "titulo",
+      "informacao-principal",
+      "apoio",
+      "legenda"
+    ]
+  },
+  "layout": {
+    "protagonista": "instrumento ou conteúdo principal da cena",
+    "apoio": [
+      "contagem",
+      "andamento",
+      "partitura quando necessária"
+    ],
+    "margens": "respiro adaptável à plataforma e ao enquadramento"
+  },
+  "depth": {
+    "surfaceTreatment": "volume sutil quando útil",
+    "effects": "não competir com a execução"
+  },
+  "textPairs": [
+    {
+      "name": "texto principal",
+      "foreground": "#f5f7fa",
+      "background": "#070b17"
+    },
+    {
+      "name": "texto de apoio",
+      "foreground": "#c5d0df",
+      "background": "#112438"
+    },
+    {
+      "name": "rótulo mão esquerda",
+      "foreground": "#091523",
+      "background": "#51edad"
+    },
+    {
+      "name": "rótulo mão direita",
+      "foreground": "#091523",
+      "background": "#bd99ff"
+    },
+    {
+      "name": "rótulo guia",
+      "foreground": "#091523",
+      "background": "#ffa757"
+    }
+  ]
+}

@@ -109,6 +109,23 @@
           "preferencia": "Escalonar entradas para guiar a atenção e manter informação estável pelo tempo necessário para leitura; preservar movimentos úteis e sincronização musical."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Princípios e demonstrações didáticas da aula de qualidade estética aprovados para aplicação flexível; nenhum instrumento ou estilo específico substituído.",
+      "componentes": [
+        {
+          "id": "direcao-de-arte",
+          "variante": null,
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "Refinar o acabamento em produções reais conforme avaliação.",
+          "preferencia": "Hierarquia visual, composição com respiro, paleta funcional e contraste, tipografia por papel, profundidade útil e consistência estética entre cenas. Priorizar demonstrações visuais no curso de animação."
+        }
+      ]
     }
   ]
 }

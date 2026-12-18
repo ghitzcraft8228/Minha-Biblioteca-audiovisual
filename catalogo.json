@@ -153,6 +153,18 @@
       "descricao": "Estruturas de aula, abertura, desenvolvimento e encerramento.",
       "versao": null,
       "variantes": []
+    },
+    {
+      "id": "direcao-de-arte",
+      "nome": "Direção de arte",
+      "caminho": "componentes/direcao-de-arte",
+      "status": "logica_testavel",
+      "descricao": "Perfis visuais por projeto, verificações de contraste e consistência semântica; comparações didáticas sem impor estilo.",
+      "versao": "0.1.0",
+      "variantes": [],
+      "documentacao": "docs/direcao-de-arte.md",
+      "demo": "exemplos/direcao-de-arte/composicao.html",
+      "testes": "tests/direcao-de-arte.test.js"
     }
   ],
   "ferramentas_externas": [

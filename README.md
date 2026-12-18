@@ -6,6 +6,7 @@ Biblioteca reutilizável de componentes para produzir animações e videoaulas c
 - Um núcleo de tempo e eventos sincronizáveis com vídeo e áudio.
 - Comportamento básico reutilizável de teclado (notas), bateria (peças/batidas) e violão (cordas/casas).
 - [Curvas de movimento e presets automáticos](docs/movimentos.md), transições e legendas. A sincronização musical permanece independente da suavização.
+- [Direção de arte e acabamento](docs/direcao-de-arte.md): perfis visuais, contraste de cores, consistência semântica e esquemas de comparação.
 - Catálogo, instruções de uso para agentes, critérios de qualidade, exemplo e testes automatizados.
 
 **Importante:** a versão inicial contém a lógica dos componentes, não modelos 3D, imagens finais, renderizador de MP4 ou biblioteca de sons. A aparência deverá ser criada e aprovada antes de virar um recurso visual definitivo. As categorias marcadas como planejadas são espaços organizados para futuras contribuições.
@@ -34,6 +35,7 @@ componentes/
     bateria/
     violao/
   motion-graphics/
+  direcao-de-arte/
   transicoes/
   legendas/
   cenarios/

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hierarquia e composição</title>
+<style>
+:root{color-scheme:light dark;--foreground:light-dark(#182235,#e5eaf0);--muted-foreground:light-dark(#586575,#b3bdcc);--font-size-base:14px}
+body{margin:0 auto;max-width:800px;padding:20px;font:14px system-ui,sans-serif;background:light-dark(#fff,#15191f);color:var(--foreground)}
+h1{font-size:20px;font-weight:600;margin:0 0 16px}
+button{font:inherit;cursor:pointer;padding:10px 14px;border-radius:6px;border:1px solid light-dark(#cbd3df,#465264);color:var(--foreground);background:light-dark(#f1f3f6,#272e38);min-height:44px}
+.text-small{font-size:12px}.text-muted{color:var(--muted-foreground)}.tabular-nums{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<h1>Hierarquia e composição</h1>
+<div id="hc-demonstracao">
+  <style>
+    #hc-demonstracao{display:grid;gap:12px; color:var(--foreground)}
+    #hc-demonstracao .comparison{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    #hc-demonstracao .example{min-width:0;display:grid;gap:5px}
+    #hc-demonstracao .scene{min-width:0;background:#101927;color:#e9f0fb;border-radius:8px;overflow:hidden;position:relative;aspect-ratio:16/11;display:grid;align-content:start;gap:6px;padding:9px;box-sizing:border-box}
+    #hc-demonstracao .busy{grid-template-rows:auto auto 1fr auto;gap:5px}
+    #hc-demonstracao .clean{grid-template-rows:auto auto 1fr auto;gap:10px}
+    #hc-demonstracao .scene h4{margin:0;line-height:1.2;font-size:clamp(12px,2.7vw,17px);font-weight:500}
+    #hc-demonstracao .busy h4{color:#ffd36b;text-align:center;border:1px solid #dfa841;border-radius:4px;padding:3px}
+    #hc-demonstracao .top{display:flex;align-items:center;justify-content:space-between;gap:5px}
+    #hc-demonstracao .beats{display:flex;gap:3px;align-items:center;justify-content:center}
+    #hc-demonstracao .beats b{font-weight:500;display:grid;place-items:center;background:#283346;color:#c7d1df;width:19px;height:19px;border-radius:3px;font-size:11px;flex-shrink:0}
+    #hc-demonstracao .beats b.on{background:#8ee3b2;color:#092a24}
+    #hc-demonstracao .busy .beats b{background:#5a3894;color:white;font-size:12px}
+    #hc-demonstracao .busy .beats b.on{background:#fbda66;color:#242020;box-shadow:0 0 8px #f2c84e}
+    #hc-demonstracao .meter{display:flex;gap:3px;align-items:center;font-size:11px;color:#b8c5d6;white-space:nowrap}
+    #hc-demonstracao .busy .meter{font-weight:500;color:#5ff3ff;border:1px solid #3b879a;border-radius:4px;padding:2px}
+    #hc-demonstracao .light{width:7px;height:7px;border-radius:50%;background:#526072}
+    #hc-demonstracao .light.on{background:#8ee3b2}
+    #hc-demonstracao .pads{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:5px;align-self:center;width:100%;max-width:205px;margin:auto;min-height:60px;max-height:100px}
+    #hc-demonstracao .pad{border:1px solid #516074;background:#233349;color:#d5e4f2;border-radius:45%;display:grid;place-items:center;height:34px;font-size:11px;transition:background 45ms,color 45ms}
+    #hc-demonstracao .pad[data-pad="kick"]{grid-column:2;grid-row:2;border-radius:8px}
+    #hc-demonstracao .pad[data-pad="snare"]{grid-column:2;grid-row:1}
+    #hc-demonstracao .pad[data-pad="hat"]{grid-column:1;grid-row:1}
+    #hc-demonstracao .pad[data-pad="crash"]{grid-column:3;grid-row:1}
+    #hc-demonstracao .pad.on{background:#8ee3b2;color:#092a24;border-color:#8ee3b2}
+    #hc-demonstracao .busy .pads{max-width:145px;gap:3px}
+    #hc-demonstracao .busy .pad{height:22px;background:#774a99;color:white;border-color:#cfa0ff;font-size:10px}
+    #hc-demonstracao .busy .pad[data-pad="kick"]{background:#a34452}
+    #hc-demonstracao .busy .pad[data-pad="hat"]{background:#877328}
+    #hc-demonstracao .busy .pad.on{background:#ffe66e;color:#23180a;box-shadow:0 0 10px #ffdb5a}
+    #hc-demonstracao .grid{display:grid;grid-template-columns:28px repeat(8,minmax(0,1fr));gap:2px;align-items:center;font-size:10px}
+    #hc-demonstracao .grid span{height:9px;background:#28364a;border-radius:2px}
+    #hc-demonstracao .grid span.hit{background:#7d9dbb}
+    #hc-demonstracao .grid span.cursor{outline:1px solid #9eebbf}
+    #hc-demonstracao .grid span.hit.cursor{background:#8ee3b2}
+    #hc-demonstracao .grid strong{font-weight:400;color:#becada}
+    #hc-demonstracao .busy .grid{font-size:10px;border:1px solid #cf95dd;padding:3px}
+    #hc-demonstracao .busy .grid span.hit{background:#c791ee}
+    #hc-demonstracao .busy .extra{font-size:10px;text-align:center;color:#fd86c4;display:flex;justify-content:space-between;gap:3px}
+    #hc-demonstracao .busy .middle{display:grid;grid-template-columns:1fr;gap:2px;align-content:center;min-height:0}
+    #hc-demonstracao .busy .extra span{border:1px solid #a45683;border-radius:3px;padding:1px 3px}
+    #hc-demonstracao .control{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    #hc-demonstracao .demo-label{font-weight:500}
+    @media(max-width:480px){#hc-demonstracao .comparison{grid-template-columns:1fr}#hc-demonstracao .scene{aspect-ratio:16/8;min-height:154px}#hc-demonstracao .clean{gap:7px}#hc-demonstracao .pads{max-width:200px} }
+  </style>
+  <div class="control"><button type="button" class="btn btn-primary" data-play>▶ Reproduzir</button><span class="text-small text-muted" data-status>90 BPM · 4/4</span></div>
+  <div class="comparison">
+    <div class="example">
+      <div class="demo-label">Tudo disputando atenção</div>
+      <div class="scene busy">
+        <h4>LEVADA DE ROCK — 4/4</h4>
+        <div class="top"><div class="meter"><i class="light"></i>90 BPM</div><div class="beats"></div></div>
+        <div class="middle"><div class="extra"><span>CHIMBAL</span><span>CAIXA</span><span>BUMBO</span></div><div class="pads"></div><div class="extra"><span>1 E 2 E</span><span>3 E 4 E</span></div></div>
+        <div class="grid"></div>
+      </div>
+    </div>
+    <div class="example">
+      <div class="demo-label">Hierarquia e respiro</div>
+      <div class="scene clean">
+        <div class="top"><h4>Levada de rock</h4><div class="meter"><i class="light"></i>90 BPM</div></div>
+        <div class="beats"></div>
+        <div class="pads"></div>
+        <div class="grid"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const root=document.getElementById('hc-demonstracao');
+    const patterns={hat:[0,1,2,3,4,5,6,7],snare:[2,6],kick:[0,4],crash:[]};
+    const labels={hat:'Chimbal',snare:'Caixa',kick:'Bumbo',crash:'Prato'};
+    const scenes=[...root.querySelectorAll('.scene')];
+    scenes.forEach(scene=>{
+      const beats=scene.querySelector('.beats');
+      for(let b=1;b<=4;b++){const el=document.createElement('b');el.textContent=b;beats.append(el);}
+      const pads=scene.querySelector('.pads');
+      for(const id of ['hat','snare','crash','kick']){const el=document.createElement('div');el.className='pad';el.dataset.pad=id;el.textContent=labels[id];pads.append(el);}
+      const grid=scene.querySelector('.grid');
+      for(const id of ['hat','snare','kick']){
+        const label=document.createElement('strong');label.textContent={hat:'Ch.',snare:'Cx.',kick:'Bm.'}[id];grid.append(label);
+        for(let step=0;step<8;step++){const el=document.createElement('span');el.dataset.step=step;if(patterns[id].includes(step))el.className='hit';grid.append(el);}
+      }
+    });
+    const button=root.querySelector('[data-play]'), status=root.querySelector('[data-status]');
+    let raf=null,t=0,origin=0;const interval=60/90/2,duration=interval*8*3;
+    function paint(seconds){
+      t=seconds;const index=Math.floor(t/interval)%8,phase=t%interval,attack=phase<.13;
+      scenes.forEach(scene=>{
+        [...scene.querySelectorAll('.beats b')].forEach((b,i)=>b.classList.toggle('on',i===Math.floor(index/2)));
+        scene.querySelector('.light').classList.toggle('on',attack&&index%2===0);
+        scene.querySelectorAll('.pad').forEach(p=>p.classList.toggle('on',attack&&patterns[p.dataset.pad].includes(index)));
+        scene.querySelectorAll('.grid span').forEach(s=>s.classList.toggle('cursor',Number(s.dataset.step)===index));
+      });
+      status.textContent='90 BPM · '+(Math.floor(index/2)+1)+(index%2?' e':'')+' · 4/4';
+    }
+    function stop(){if(raf!==null)cancelAnimationFrame(raf);raf=null;button.textContent='▶ Reproduzir';}
+    function tick(now){const s=(now-origin)/1000;if(s>=duration){stop();paint(0);return;}paint(s);raf=requestAnimationFrame(tick);}
+    button.onclick=()=>{if(raf!==null){stop();return;}origin=performance.now()-t*1000;button.textContent='Ⅱ Pausar';raf=requestAnimationFrame(tick);};
+    paint(0);
+  })();
+  </script>
+</div>
+
+</body>
+</html>

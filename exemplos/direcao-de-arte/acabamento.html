@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paleta, tipografia e consistência</title>
+<style>
+:root{color-scheme:light dark;--foreground:light-dark(#182235,#e5eaf0);--muted-foreground:light-dark(#586575,#b3bdcc);--font-size-base:14px}
+body{margin:0 auto;max-width:800px;padding:20px;font:14px system-ui,sans-serif;background:light-dark(#fff,#15191f);color:var(--foreground)}
+h1{font-size:20px;font-weight:600;margin:0 0 16px}
+button{font:inherit;cursor:pointer;padding:10px 14px;border-radius:6px;border:1px solid light-dark(#cbd3df,#465264);color:var(--foreground);background:light-dark(#f1f3f6,#272e38);min-height:44px}
+.text-small{font-size:12px}.text-muted{color:var(--muted-foreground)}.tabular-nums{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<h1>Paleta, tipografia e consistência</h1>
+<div id="acabamento-visual">
+  <style>
+    #acabamento-visual{display:grid;gap:12px}
+    #acabamento-visual .controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    #acabamento-visual .compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    #acabamento-visual .example{min-width:0;display:grid;gap:6px}
+    #acabamento-visual .demo{color:#e7edf8;background:#111b2d;aspect-ratio:16/10;border-radius:6px;overflow:hidden;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:9px;min-height:156px}
+    #acabamento-visual .heading{display:flex;justify-content:space-between;align-items:center;gap:5px}
+    #acabamento-visual .heading strong{font-weight:500}
+    #acabamento-visual .scene-name{font-size:clamp(13px,2vw,18px)}
+    #acabamento-visual .tempo{font-size:11px;color:#a9b7ca;white-space:nowrap}
+    #acabamento-visual .main{display:grid;gap:6px}
+    #acabamento-visual .main .formula{font-size:clamp(15px,2.4vw,24px);font-weight:500}
+    #acabamento-visual .roles{display:flex;gap:8px;flex-wrap:wrap;font-size:11px}
+    #acabamento-visual .roles span{display:flex;align-items:center;gap:4px}
+    #acabamento-visual .roles i{width:7px;height:7px;border-radius:2px;background:currentColor}
+    #acabamento-visual .keyboard{position:relative;display:flex;gap:2px;min-height:55px}
+    #acabamento-visual .key{background:#e1e7f1;color:#26334a;border-radius:0 0 3px 3px;flex:1;min-width:0;position:relative;display:flex;align-items:flex-end;justify-content:center;font-size:10px;padding-bottom:5px}
+    #acabamento-visual .key[data-hand="left"]{background:var(--left);color:#172333}
+    #acabamento-visual .key[data-hand="right"]{background:var(--right);color:#172333}
+    #acabamento-visual .left{color:var(--left)}#acabamento-visual .right{color:var(--right)}
+    #acabamento-visual .black{position:absolute;width:8%;height:59%;background:#172033;border-radius:0 0 3px 3px;z-index:1;top:0}
+    #acabamento-visual .good{--left:#65deb4;--right:#c5a6f7;background:linear-gradient(160deg,#18273a,#101827)}
+    #acabamento-visual .good .keyboard{background:#080d17;border-radius:3px;box-shadow:0 7px 11px #0005;padding:3px 3px 0}
+    #acabamento-visual .good .key{border-bottom:4px solid #aab6c8}
+    #acabamento-visual .good .key[data-hand]{border-bottom:4px solid color-mix(in srgb,currentColor 25%,transparent)}
+    #acabamento-visual .good .black{box-shadow:0 3px 3px #0005;top:3px}
+    #acabamento-visual .bad{--left:#fbca52;--right:#ff82be;background:#172239}
+    #acabamento-visual .bad[data-scene="1"]{--left:#a8dc64;--right:#67cdff;background:#233041}
+    #acabamento-visual .bad .scene-name{font-family:Georgia,serif;color:#ffa7da;font-weight:bold}
+    #acabamento-visual .bad .main .formula{font-family:monospace;color:#8291a6;font-size:13px;text-align:center}
+    #acabamento-visual .bad .tempo{color:#78d7ff;font-style:italic}
+    #acabamento-visual .bad .roles{justify-content:center;font-style:italic}
+    #acabamento-visual .bad .keyboard{gap:4px;min-height:48px}
+    #acabamento-visual .bad .key{border-radius:5px}
+    #acabamento-visual .bad[data-scene="1"] .scene-name{color:#5de4ed;font-family:monospace}
+    #acabamento-visual .bad[data-scene="1"] .formula{font-family:Georgia,serif;color:#a0adbd}
+    #acabamento-visual .foot{font-size:11px;color:#c7d2e2;display:flex;justify-content:space-between;align-items:center}
+    @media(max-width:500px){#acabamento-visual .compare{grid-template-columns:1fr}#acabamento-visual .demo{aspect-ratio:16/8;min-height:152px}#acabamento-visual .scene-name{font-size:16px}#acabamento-visual .main .formula{font-size:19px}#acabamento-visual .bad .main .formula{font-size:13px}}
+  </style>
+  <div class="controls"><button type="button" class="btn btn-primary" data-next>Alternar cena →</button><span class="text-small text-muted" data-status>Explicação do acorde</span></div>
+  <div class="compare">
+    <div class="example">
+      <div>Sem padrão visual</div>
+      <div class="demo bad" data-scene="0">
+        <div class="heading"><strong class="scene-name"></strong><span class="tempo">60 BPM</span></div>
+        <div class="main"><div class="formula"></div><div class="roles"><span class="left"><i></i>Esquerda</span><span class="right"><i></i>Direita</span></div></div>
+        <div class="keyboard"></div>
+        <div class="foot"><span class="caption">Acorde e baixo</span><span>4/4</span></div>
+      </div>
+    </div>
+    <div class="example">
+      <div>Com direção de arte</div>
+      <div class="demo good" data-scene="0">
+        <div class="heading"><strong class="scene-name"></strong><span class="tempo">60 BPM</span></div>
+        <div class="main"><div class="formula"></div><div class="roles"><span class="left"><i></i>Esquerda</span><span class="right"><i></i>Direita</span></div></div>
+        <div class="keyboard"></div>
+        <div class="foot"><span class="caption">Acorde e baixo</span><span>4/4</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const root=document.getElementById('acabamento-visual');
+    const displays=[...root.querySelectorAll('.demo')];
+    const keys=['Dó','Ré','Mi','Fá','Sol','Lá','Si','Dó','Ré','Mi','Fá','Sol','Lá','Si'];
+    const blackAfter=[0,1,3,4,5,7,8,10,11,12];
+    const scenes=[
+      {title:'Dó maior',formula:'Dó + Mi + Sol',caption:'Acorde e baixo',name:'Explicação do acorde',left:[0],right:[7,9,11]},
+      {title:'Lá menor',formula:'Lá + Dó + Mi',caption:'Mudança de acorde',name:'Aplicação musical',left:[5],right:[7,9,12]}
+    ];
+    displays.forEach(display=>{
+      const board=display.querySelector('.keyboard');
+      keys.forEach((note,i)=>{const k=document.createElement('div');k.className='key';k.dataset.note=i;k.textContent=note;board.append(k);});
+      blackAfter.forEach(index=>{const k=document.createElement('div');k.className='black';k.style.width=(65/keys.length)+'%';k.style.left=((index+1)/keys.length*100-32.5/keys.length)+'%';board.append(k);});
+    });
+    let scene=0;
+    function draw(){
+      const data=scenes[scene];
+      displays.forEach(display=>{
+        display.dataset.scene=scene;
+        display.querySelector('.scene-name').textContent=data.title;
+        display.querySelector('.formula').textContent=data.formula;
+        display.querySelector('.caption').textContent=data.caption;
+        display.querySelectorAll('.key').forEach(key=>{
+          const i=Number(key.dataset.note);
+          delete key.dataset.hand;
+          if(data.right.includes(i))key.dataset.hand='right';
+          if(data.left.includes(i))key.dataset.hand='left';
+        });
+      });
+      root.querySelector('[data-status]').textContent=data.name;
+    }
+    root.querySelector('[data-next]').onclick=()=>{scene=(scene+1)%scenes.length;draw();};
+    draw();
+  })();
+  </script>
+</div>
+
+</body>
+</html>

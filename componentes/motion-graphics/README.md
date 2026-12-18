@@ -1,4 +1,4 @@
-# Motion graphics — lógica v0.2.0
+# Motion graphics — lógica v0.3.0
 
 Progresso, interpolação e suavização de movimento, com seleção de curva por função do elemento.
 
@@ -7,6 +7,8 @@ Progresso, interpolação e suavização de movimento, com seleção de curva po
 - `motionPresets` e `resolveMotionCurve(preset,override)` selecionam curvas por função; elementos temporais não aceitam curvas não lineares.
 - `motionAt(t,options)` calcula uma posição, escala, opacidade ou ângulo a partir de tempo, duração, extremos e preset.
 - `impactAt(t,options)` anima um golpe simples preservando o instante de contato.
+- `staggerAt(t,options)` escalona elementos visuais sem alterar o relógio musical.
+- `enterHoldExitAt(t,options)` combina entrada, repouso visual e saída ajustáveis.
 
 Consulte [as regras e os exemplos](../../docs/movimentos.md).
 Execute `node exemplos/movimentos.js` e `npm test` na raiz.

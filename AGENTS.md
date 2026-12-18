@@ -50,3 +50,10 @@ Para a linha vocal, consulte componentes/audio/variantes/rosvot/README.md e test
 - Evite suavização indiscriminada, deformações e movimentos distrativos. Cortes secos, deslocamentos constantes e movimentos abruptos são válidos quando intencionais. Exceções estéticas não podem distorcer informações temporais.
 - Verifique o uso das curvas no renderizador efetivamente escolhido; não declare integração automática se o componente não foi importado ou adaptado. Confira a cena de amostra, o sincronismo e o resultado exportado.
 - No curso de animação, após estudar uma técnica, avalie se cabe uma regra permanente ou código reutilizável; proponha a integração e, após aprovação, implemente, teste, documente e registre o commit. Não converta todo conceito artístico em uma restrição rígida.
+
+## Direção de arte e acabamento
+- Consulte `docs/direcao-de-arte.md` e o perfil visual do projeto antes do storyboard ou renderização. Defina o protagonista, ordene as informações auxiliares e preserve espaços de respiro. Não destaque nem exiba tudo simultaneamente.
+- Use uma paleta funcional e contraste legível; mantenha cores semânticas consistentes por curso, em especial verde/esquerda, roxo/direita e laranja/melodia de referência no piano. Não imponha um estilo ou transponha preferências visuais entre cursos sem indicação.
+- Use tipografia coerente por papel, com leitura confortável no celular. Aplique profundidade, iluminação, sombras e acabamentos somente quando beneficiam a leitura, a naturalidade ou a proposta artística; não imponha 3D.
+- Preserve a identidade entre cenas e aulas ao reutilizar perfis, referências e componentes já aprovados. Varie o layout conforme a função e documente exceções. Consulte as verificações auxiliares de `componentes/direcao-de-arte`, mas sempre revise o render final.
+- No curso de animação, priorize demonstrações práticas e comparações visuais de técnicas, em vez de exercícios obrigatórios ao fim de cada subtópico. Aplique o padrão aprovado progressivamente às próximas produções e refine com as avaliações.
