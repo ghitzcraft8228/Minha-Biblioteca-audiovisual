@@ -54,3 +54,6 @@ Não guardar chaves de API, credenciais, arquivos pessoais, narrações privadas
 
 ## Transcrição local
 A variante experimental [Whisper](componentes/legendas/variantes/whisper) gera SRT e JSON com tempos por palavra a partir da narração final. Requer Python e instalação opcional. Revise o texto e os tempos antes de renderizar.
+
+## Transcrição musical
+[Instalador e teste](componentes/audio/variantes/transcricao-musical) para extração experimental de notas, MIDI e MusicXML com separação vocal opcional.

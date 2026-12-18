@@ -102,10 +102,19 @@
       "id": "audio",
       "nome": "Áudio",
       "caminho": "componentes/audio",
-      "status": "planejado",
+      "status": "experimental",
       "descricao": "Efeitos, narração, trilhas e sincronização com licenças.",
-      "versao": null,
-      "variantes": []
+      "versao": "0.1.0",
+      "variantes": [
+        {
+          "id": "transcricao-musical",
+          "nome": "Transcrição musical local",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "caminho": "componentes/audio/variantes/transcricao-musical",
+          "demo": "componentes/audio/variantes/transcricao-musical/testar.py"
+        }
+      ]
     },
     {
       "id": "modelos-de-video",

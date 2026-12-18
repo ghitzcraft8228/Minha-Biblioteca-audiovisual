@@ -29,3 +29,6 @@
 3. Na própria entrega, liste brevemente os componentes e versões usados e pergunte “O que você quer manter, mudar ou descartar?”. Aceite uma resposta livre. Em revisões, destaque as mudanças. Não condicione a entrega à resposta.
 4. Ao receber a avaliação, atualize avaliacoes/historico.json conforme avaliacoes/README.md na mesma conversa. Registre preferências e correções por curso. Aprovar o vídeo inteiro não aprova automaticamente suas partes. Só promova uma variante no catálogo quando houver aprovação explícita dessa versão para reutilização.
 5. Verifique a gravação e informe o commit. Sem acesso, peça a avaliação normalmente e entregue o registro pendente sem afirmar que foi salvo.
+
+## Transcrição de músicas
+Para tirar melodias de áudio ou vídeo autorizado, consulte componentes/audio/variantes/transcricao-musical/README.md. Confira FFmpeg e o ambiente com testar.py. Se faltar a instalação, use bash instalar.sh nessa pasta em Linux compatível. Verifique os resultados com a fonte antes de usar em aulas. Não publique áudio, pesos ou saídas pessoais.
