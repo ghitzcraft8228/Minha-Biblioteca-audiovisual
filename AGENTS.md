@@ -32,3 +32,5 @@
 
 ## Transcrição de músicas
 Para tirar melodias de áudio ou vídeo autorizado, consulte componentes/audio/variantes/transcricao-musical/README.md. Confira FFmpeg e o ambiente com testar.py. Se faltar a instalação, use bash instalar.sh nessa pasta em Linux compatível. Verifique os resultados com a fonte antes de usar em aulas. Não publique áudio, pesos ou saídas pessoais.
+
+Para a linha vocal, consulte componentes/audio/variantes/rosvot/README.md e teste a variante experimental ROSVOT em ambiente separado. Compare a gravação e a voz isolada se necessário. Preserve o Basic Pitch para notas simultâneas. Confira o tom, as durações e a métrica antes da aula.

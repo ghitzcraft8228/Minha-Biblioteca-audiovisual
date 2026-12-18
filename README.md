@@ -57,3 +57,5 @@ A variante experimental [Whisper](componentes/legendas/variantes/whisper) gera S
 
 ## Transcrição musical
 [Instalador e teste](componentes/audio/variantes/transcricao-musical) para extração experimental de notas, MIDI e MusicXML com separação vocal opcional.
+
+Para canto, use o [ROSVOT experimental em CPU](componentes/audio/variantes/rosvot) com ambiente separado, teste de voz sintética e exportação MIDI, MusicXML e JSON.
