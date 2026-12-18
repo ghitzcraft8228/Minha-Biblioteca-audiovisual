@@ -60,5 +60,12 @@ A mesma duração e os mesmos pontos inicial/final são preservados. O caso de g
 4. Deixe espaço para exceções (cortes secos e movimentos abruptos intencionais). Revise a amostra e o vídeo. Use a informação do projeto e do histórico de avaliações para definir o que parece natural.
 5. Não substitua uma variante visual existente sem teste e aprovação. Onde o renderer já usa sua própria interpolação, adapte os mesmos princípios e valide a sincronização.
 
+## Antecipação, rearticulação e movimentos secundários
+
+- Se o aluno precisa tocar junto, mostre pistas do que vem depois: barras de notas caindo ou o marcador de antecipação aprovado no violão. O movimento informativo mantém o relógio original.
+- A repetição da mesma nota precisa indicar um novo ataque visual. O brilho recua brevemente antes do ataque quando não há pausa suficiente (até 65 ms, reduzido conforme o intervalo); no ataque, retorna ao valor integral e recebe um pulso. Para intervalos entre ataques menores que 160 ms, o efeito usa apenas pulso, sem inventar desligamento. Esses valores são escolhas iniciais de renderização, não uma regra musical.
+- A lógica está em `componentes/instrumentos/teclado/index.js` e já é acessível em notas-caindo e rolagem-por-mao. `articulation` contém `midi`, `attackTime`, `repeated`, `intensity` e `pulse`. Multiplique o brilho por `intensity` e aplique um realce proporcional a `pulse` sem mudar as barras, o áudio, as cores de mão ou `active`. O Canvas da demo já aplica os valores; outros renderizadores precisam dessa adaptação. Verifique o efeito no FPS final: ataques mais rápidos que a resolução temporal do vídeo não podem ser mostrados individualmente.
+- Use movimentos secundários quando houver função perceptiva ou didática, não como ornamentação obrigatória. Preserve o marcador de violão aprovado sem acrescentar vibração das cordas por padrão. Não altere variantes aprovadas de outros instrumentos.
+
 ## Validação
 Na raiz: `node exemplos/movimentos.js` para comparar amostras e `npm test` para verificar extremos, curvas, presets, precisão musical, golpe e compatibilidade com as transições anteriores. Sem dependências adicionais. Isto não constitui teste de renderização com ferramentas externas.

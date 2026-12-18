@@ -1,4 +1,4 @@
-import { noteInfo, keyboardState } from "../../index.js";
+import { noteInfo, keyboardState, keyboardArticulation } from "../../index.js";
 const names = "C C♯ D D♯ E F F♯ G G♯ A A♯ B".split(" ");
 export function frame(notes, t, { low = 36, high = 71, lookAhead = 2.5 } = {}) {
   const active = keyboardState(notes, t);
@@ -31,10 +31,10 @@ export function frame(notes, t, { low = 36, high = 71, lookAhead = 2.5 } = {}) {
       top: 1 + (t - n.start - n.duration) / lookAhead,
     });
   }
-  return { keys, count, active, bars };
+  return { keys, count, active, bars, articulation: keyboardArticulation(notes, t) };
 }
 export function draw(ctx, notes, t, options = {}) {
-  const { keys, count, active, bars } = frame(notes, t, options);
+  const { keys, count, active, bars, articulation } = frame(notes, t, options);
   const { width: w, height: h } = ctx.canvas;
   const line = h * 0.7,
     unit = w / count,
@@ -114,6 +114,7 @@ export function draw(ctx, notes, t, options = {}) {
         .sort((a, b) => b.start - a.start)[0],
     ]),
   );
+  const articulations = new Map(articulation.map(a => [a.midi, a]));
   for (const k of [...keys].sort((a, b) => a.preta - b.preta)) {
     const hit = hits.get(k.midi),
       c = hit && color(hit),
@@ -135,6 +136,15 @@ export function draw(ctx, notes, t, options = {}) {
       ),
       5,
     );
+    if (hit) {
+      const a = articulations.get(k.midi);
+      ctx.save();
+      ctx.globalAlpha = (1-a.intensity)*.88;
+      box(x - B / 2, Y, B, H - 10, k.preta ? "#080d15" : "#bfcce2", 5);
+      ctx.globalAlpha = a.pulse * a.intensity * .65;
+      box(x - B / 2, Y, B, H - 10, "#ffffff", 5);
+      ctx.restore();
+    }
     if (k.preta) box(x - B * 0.4, Y + H - 16, B * 0.8, 2, "#ffffff55");
     if (k.midi % 12 === 0 || hit)
       label(
@@ -157,6 +167,7 @@ export function draw(ctx, notes, t, options = {}) {
     light.addColorStop(1, c + "00");
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
+    ctx.globalAlpha = articulations.get(b.midi).intensity;
     box(x - R, line - R, R * 2, R * 2, light);
     if (f > 0)
       for (let j = 0; j < 11; j++) {

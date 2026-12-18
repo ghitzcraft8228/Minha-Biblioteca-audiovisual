@@ -6,13 +6,13 @@
       "nome": "Teclado",
       "caminho": "componentes/instrumentos/teclado",
       "status": "logica_testavel",
-      "descricao": "Notas MIDI e estados ativos, independente da aparência.",
-      "versao": "0.1.0",
+      "descricao": "Notas MIDI, estados ativos e rearticulação visual independente do relógio musical.",
+      "versao": "0.2.0",
       "variantes": [
         {
           "id": "notas-caindo",
           "nome": "Notas caindo",
-          "versao": "0.1.0",
+          "versao": "0.2.0",
           "status": "experimental",
           "caminho": "componentes/instrumentos/teclado/variantes/notas-caindo",
           "demo": "componentes/instrumentos/teclado/variantes/notas-caindo/demo.html"
@@ -20,7 +20,7 @@
         {
           "id": "rolagem-por-mao",
           "nome": "Rolagem por mão e guia separada",
-          "versao": "0.1.0",
+          "versao": "0.2.0",
           "status": "experimental",
           "caminho": "componentes/instrumentos/teclado/variantes/rolagem-por-mao",
           "demo": "componentes/instrumentos/teclado/variantes/rolagem-por-mao/exemplo.js"

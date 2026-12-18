@@ -51,6 +51,47 @@
           "preferencia": "Usar o modelo de mesa de nove pads com baquetas animadas, grade rítmica e montagem progressiva da levada."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.2.0",
+      "avaliacaoGeral": "Requisitos de antecipação, rearticulação e sobriedade visual aprovados; não equivale à aprovação visual das variantes experimentais.",
+      "componentes": [
+        {
+          "id": "motion-graphics",
+          "variante": null,
+          "versao": "0.2.0",
+          "decisao": "aprovado",
+          "ajuste": null,
+          "preferencia": "Antecipar quando ajuda a percepção; incluir movimentos secundários apenas quando contribuem sem disputar atenção."
+        },
+        {
+          "id": "instrumentos-teclado",
+          "variante": "notas-caindo",
+          "versao": "0.2.0",
+          "decisao": "melhorar",
+          "ajuste": "Cada novo ataque da mesma tecla precisa de recuo e retorno de brilho, ou pulso em repetições rápidas. Correção implementada; aparência em vídeo real pendente de revisão.",
+          "preferencia": "Preservar duração, áudio e instante de ataque; mostrar separadamente cada toque repetido."
+        },
+        {
+          "id": "instrumentos-teclado",
+          "variante": "rolagem-por-mao",
+          "versao": "0.2.0",
+          "decisao": "melhorar",
+          "ajuste": "Cada novo ataque da mesma tecla precisa de recuo e retorno de brilho, ou pulso em repetições rápidas. Correção implementada; aparência em vídeo real pendente de revisão.",
+          "preferencia": "Preservar duração, áudio e instante de ataque; mostrar separadamente cada toque repetido."
+        },
+        {
+          "id": "instrumentos-violao",
+          "variante": "arpejos",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": null,
+          "preferencia": "Manter marcador de antecipação já aprovado; não adicionar vibração decorativa das cordas por padrão."
+        }
+      ]
     }
   ]
 }

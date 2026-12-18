@@ -1,7 +1,7 @@
 import {frame} from '../notas-caindo/index.js'
 import {activeEvents,validateEvent} from '../../../../../nucleo/tempo.js'
 
-// O ataque seguinte substitui o anterior sem exigir uma pausa artificial.
+// Os ataques permanecem no tempo musical; articulation oferece o recuo e o pulso visuais.
 export function rollByHand(events,t,{flash=.13,...keyboard}={}){
   if(!Number.isFinite(t)||t<0||!Number.isFinite(flash)||flash<=0) throw new RangeError('Tempo inválido')
   for(const e of events){

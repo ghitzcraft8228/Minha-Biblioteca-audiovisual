@@ -28,7 +28,8 @@
     }
   </style>
   <main>
-    Esquerda 🟢 • Direita 🟣 • C – G – Am – F
+    Esquerda 🟢 • Direita 🟣
+    <label>Trecho <select aria-label="Trecho"><option value="chords">C – G – Am – F</option><option value="repeated">Notas repetidas e sustentadas</option></select></label>
     <canvas width="1600" height="900"></canvas>
     <button>Reproduzir</button
     ><input
@@ -38,19 +39,25 @@
       value="0"
       aria-label="Tempo em segundos"
     />
-    Prévia visual sem áudio • 96 BPM
+    Prévia visual sem áudio • acordes a 96 BPM
   </main>
   <script type="module">
     import { draw } from "./index.js";
     import { notes, options, duration } from "./exemplo.js";
     const ctx = document.querySelector("canvas").getContext("2d"),
       button = document.querySelector("button"),
-      slider = document.querySelector("input");
+      slider = document.querySelector("input"),
+      select = document.querySelector("select");
+    const repetitions = [
+      {midi:48, hand:"left", start:2.5, duration:3},
+      ...[0,.5,1,1.1,1.2,1.3,2].map((x,i,all)=>({midi:60, hand:"right",start:2.5+x,duration:(all[i+1]??3)-x})),
+    ];
+    const endTime = () => select.value === "repeated" ? 6 : duration;
     let offset = 0,
       id = null;
-    slider.max = duration;
+    slider.max = endTime();
     function paint() {
-      draw(ctx, notes, +slider.value, options);
+      draw(ctx, select.value === "repeated" ? repetitions : notes, +slider.value, select.value === "repeated" ? {...options, low:48, high:64, beat:0} : options);
     }
     function stop() {
       cancelAnimationFrame(id);
@@ -60,15 +67,18 @@
     function play() {
       slider.value = performance.now() / 1000 - offset;
       paint();
-      if (+slider.value >= duration) stop();
+      if (+slider.value >= endTime()) stop();
       else id = requestAnimationFrame(play);
     }
     button.onclick = () => {
       if (id !== null) return stop();
-      if (+slider.value >= duration) slider.value = 0;
+      if (+slider.value >= endTime()) slider.value = 0;
       offset = performance.now() / 1000 - slider.value;
       button.textContent = "Pausar";
       play();
+    };
+    select.onchange = () => {
+      stop(); slider.max = endTime(); slider.value = 0; paint();
     };
     slider.oninput = () => {
       stop();
