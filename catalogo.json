@@ -236,6 +236,46 @@
       "versao_testada": "1.2.1",
       "status": "experimental",
       "exemplo": "componentes/legendas/variantes/whisper"
+    },
+    {
+      "nome": "FFmpeg",
+      "repositorio": "https://github.com/FFmpeg/FFmpeg",
+      "documentacao": "https://ffmpeg.org/documentation.html",
+      "uso": "Processar, cortar, combinar, filtrar e exportar áudio e vídeo; conferir duração, formatos e parâmetros da exportação.",
+      "licenca": "LGPL/GPL conforme configuração; consultar https://ffmpeg.org/legal.html.",
+      "custo": "Software livre, execução local; sem cobrança por render do projeto. Custos de infraestrutura e codecs/licenças aplicáveis são independentes.",
+      "limites": "Não substitui automaticamente um motor de animação nem a direção de arte. Desempenho e codecs dependem da instalação.",
+      "status": "referenciado"
+    },
+    {
+      "nome": "ElevenLabs",
+      "repositorio": "https://github.com/elevenlabs/elevenlabs-python",
+      "documentacao": "https://elevenlabs.io/docs/overview",
+      "uso": "Gerar narração, vozes e efeitos sonoros conforme autorização; ajustar interpretação e pronúncia PT-BR; exportar áudio final para marcação temporal.",
+      "licenca": "Serviço com termos e direitos de uso por plano; SDK não equivale a acesso gratuito ao serviço. Conferir https://elevenlabs.io/pricing.",
+      "custo": "Plano gratuito com limites e planos pagos por créditos; confira preços e direitos no momento do uso. Não gastar créditos pagos sem autorização.",
+      "limites": "Depende de conexão, acesso, voz, modelo e créditos. Não compartilhar chaves; não reproduzir/clonar vozes sem autorização.",
+      "status": "referenciado"
+    },
+    {
+      "nome": "Manim",
+      "repositorio": "https://github.com/ManimCommunity/manim",
+      "documentacao": "https://docs.manim.community/en/stable/",
+      "uso": "Animar diagramas, fórmulas, transformações, relações abstratas e explicações geométricas por código Python quando for adequado.",
+      "licenca": "MIT (Manim Community Edition); assets externos têm seus próprios direitos.",
+      "custo": "Gratuito para execução local; custo computacional separado.",
+      "limites": "Requer ambiente Python e dependências conforme a instalação. Nem sempre é a opção mais econômica para cenas de instrumentos ou edição geral.",
+      "status": "referenciado"
+    },
+    {
+      "nome": "Three.js",
+      "repositorio": "https://github.com/mrdoob/three.js",
+      "documentacao": "https://threejs.org/docs/",
+      "uso": "Construir e animar cenas 3D, objetos, câmeras, iluminação e instrumentos quando o volume e os ângulos contribuírem para o resultado.",
+      "licenca": "MIT; modelos, texturas e assets externos têm licenças próprias.",
+      "custo": "Gratuito para execução local; custo de computação e assets separado.",
+      "limites": "Biblioteca 3D, não produz por si só um MP4 final. Qualidade de modelos, geometria, desempenho e renderizador devem ser verificados.",
+      "status": "referenciado"
     }
   ]
 }

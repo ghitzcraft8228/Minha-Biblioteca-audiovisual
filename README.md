@@ -26,7 +26,7 @@ npm test
 npm run demo
 node exemplos/movimentos.js
 ```
-Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção. O catálogo é um repertório de opções, não uma lista de ferramentas obrigatórias por vídeo. Preserve os resultados visuais aprovados, escolhendo a implementação mais adequada e econômica.
+Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção. O catálogo é um repertório de opções, não uma lista de ferramentas obrigatórias por vídeo. O status `referenciado` registra uma opção identificada; não comprova instalação ou teste da ferramenta no ambiente atual. Um SDK ou repositório de código não garante acesso a um serviço hospedado. Preserve os resultados visuais aprovados, escolhendo a implementação mais adequada e econômica.
 
 ## Estrutura
 ```
