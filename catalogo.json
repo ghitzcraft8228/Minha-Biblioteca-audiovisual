@@ -34,7 +34,16 @@
       "status": "logica_testavel",
       "descricao": "Eventos por peça e sincronização de batidas.",
       "versao": "0.1.0",
-      "variantes": []
+      "variantes": [
+        {
+          "id": "mesa",
+          "nome": "Bateria de mesa com nove pads",
+          "versao": "0.1.0",
+          "status": "aprovado",
+          "curso": "bateria",
+          "caminho": "componentes/instrumentos/bateria/variantes/mesa"
+        }
+      ]
     },
     {
       "id": "instrumentos-violao",

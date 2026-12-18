@@ -1,0 +1,5 @@
+*.wav
+*.mp4
+*.jpg
+beats.jsonl
+__pycache__/

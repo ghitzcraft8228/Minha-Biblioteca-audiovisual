@@ -17,6 +17,40 @@
           "preferencia": "Mostrar posições futuras no braço e antecipar a próxima nota com marcador branco e rastro curto."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "bateria",
+      "video": "Beat It",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Modelo aprovado para reutilização no curso de bateria.",
+      "componentes": [
+        {
+          "id": "instrumentos-bateria",
+          "variante": "mesa",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "A correspondência dos sons com os pads físicos continua provisória.",
+          "preferencia": "Usar o modelo de mesa de nove pads com baquetas animadas, grade rítmica e montagem progressiva da levada."
+        }
+      ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "bateria",
+      "video": "Sunflower",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Modelo aprovado para reutilização no curso de bateria.",
+      "componentes": [
+        {
+          "id": "instrumentos-bateria",
+          "variante": "mesa",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "A correspondência dos sons com os pads físicos continua provisória.",
+          "preferencia": "Usar o modelo de mesa de nove pads com baquetas animadas, grade rítmica e montagem progressiva da levada."
+        }
+      ]
     }
   ]
 }
