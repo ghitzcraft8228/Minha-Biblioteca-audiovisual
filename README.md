@@ -26,7 +26,7 @@ npm test
 npm run demo
 node exemplos/movimentos.js
 ```
-Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção.
+Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção. O catálogo é um repertório de opções, não uma lista de ferramentas obrigatórias por vídeo. Preserve os resultados visuais aprovados, escolhendo a implementação mais adequada e econômica.
 
 ## Estrutura
 ```
@@ -62,4 +62,4 @@ A variante experimental [Whisper](componentes/legendas/variantes/whisper) gera S
 ## Transcrição musical
 [Instalador e teste](componentes/audio/variantes/transcricao-musical) para extração experimental de notas, MIDI e MusicXML com separação vocal opcional.
 
-Para canto, use o [ROSVOT experimental em CPU](componentes/audio/variantes/rosvot) com ambiente separado, teste de voz sintética e exportação MIDI, MusicXML e JSON.
+Para canto, considere o [ROSVOT experimental em CPU](componentes/audio/variantes/rosvot) com ambiente separado, teste de voz sintética e exportação MIDI, MusicXML e JSON.

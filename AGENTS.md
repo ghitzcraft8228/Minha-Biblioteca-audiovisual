@@ -14,11 +14,11 @@
 
 ## Seleção de ferramentas para vídeos
 
-- Antes do storyboard, consulte `ferramentas_externas` em `catalogo.json`. Escolha por cena e reutilize os componentes locais compatíveis. Uma entrada no catálogo não implica instalação ou aprovação.
-- Considere Remotion para modelos em React, Motion Canvas para explicações animadas, MIDIVisualizer para execução ao piano e HyperFrames para composição e edição. Combine apenas quando houver benefício didático.
+- Antes do storyboard, consulte `ferramentas_externas` em `catalogo.json` como repertório de opções. A consulta é obrigatória quando houver acesso; o uso de qualquer ferramenta específica não é. Selecione por cena conforme qualidade, necessidade, custo, disponibilidade e compatibilidade; reutilize componentes compatíveis. Uma ferramenta catalogada, testada ou preferida não é uma dependência obrigatória de toda produção. Use outra ferramenta ou solução local mais simples quando adequada; quando o usuário solicitar uma ferramenta explicitamente para uma produção, respeite o pedido e informe se houver impedimento.
+- Remotion, Motion Canvas, MIDIVisualizer, HyperFrames, Three.js, FFmpeg, ElevenLabs, Manim e demais ferramentas são opções selecionadas conforme a função da cena; não é necessário utilizar todas, nem combinar ferramentas se uma solução simples resolver. Combine apenas quando houver benefício real. Uma dependência técnica do componente selecionado pode ser necessária para aquele componente, não para outros projetos.
 - Para uma ferramenta ainda sem teste, valide uma cena curta antes da produção completa. Confira a licença vigente e informe quais ferramentas foram de fato usadas. Não contrate planos nem consuma créditos pagos sem autorização.
 
-- No curso de acompanhamento ao piano, use Remotion para explicações conceituais, teclado ilustrativo e grades rítmicas. Nas demonstrações musicais, execução de trechos ou músicas completas e exercícios para tocar junto, use piano roll com notas caindo no estilo MIDIVisualizer, preferencialmente com MIDIVisualizer. Sincronize barras, duração real das notas, áudio e teclas; mão esquerda verde, direita roxa, melodia de referência laranja quando separada. Motion Canvas segue disponível como alternativa para explicações.
+- No curso de acompanhamento ao piano, Remotion é uma preferência para explicações conceituais, teclado ilustrativo e grades rítmicas, não uma obrigação. Para demonstrações musicais, execução de trechos ou músicas completas e exercícios para tocar junto, preserve a referência visual aprovada de piano roll com notas caindo; MIDIVisualizer é uma opção preferida, mas qualquer renderizador capaz de reproduzir o resultado com precisão pode ser utilizado. Sincronize barras, duração real das notas, áudio e teclas; mão esquerda verde, direita roxa, melodia de referência laranja quando separada. Motion Canvas e outras soluções seguem disponíveis para explicações.
 - Antes de produzir cada aula de piano baseada em repertório, localize uma partitura confiável e legalmente utilizável, registre a fonte e confira melodia, métrica, ritmo, anacruse e compatibilidade com a cifra. Documente transposição ou simplificação. Se não conseguir validar a partitura, informe a pendência e não invente a transcrição.
 - Para violão, consulte exemplos/leitura-violao. Considere VexFlow para a pauta, alphaTab para a tablatura e SVGuitar para diagramas de acordes.
 
@@ -33,7 +33,7 @@
 ## Transcrição de músicas
 Para tirar melodias de áudio ou vídeo autorizado, consulte componentes/audio/variantes/transcricao-musical/README.md. Confira FFmpeg e o ambiente com testar.py. Se faltar a instalação, use bash instalar.sh nessa pasta em Linux compatível. Verifique os resultados com a fonte antes de usar em aulas. Não publique áudio, pesos ou saídas pessoais.
 
-Para a linha vocal, consulte componentes/audio/variantes/rosvot/README.md e teste a variante experimental ROSVOT em ambiente separado. Compare a gravação e a voz isolada se necessário. Preserve o Basic Pitch para notas simultâneas. Confira o tom, as durações e a métrica antes da aula.
+Para a linha vocal, considere a variante experimental ROSVOT em componentes/audio/variantes/rosvot/README.md; se a escolher, teste em ambiente separado. Compare a gravação e a voz isolada se necessário. Preserve o Basic Pitch para notas simultâneas. Confira o tom, as durações e a métrica antes da aula.
 
 
 ## Padrão de movimento e sincronização
