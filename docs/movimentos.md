@@ -1,4 +1,4 @@
-# Padrão de movimentos — v0.2.0
+# Padrão de movimentos — v0.3.0
 
 **Objetivo:** deixar movimentos mais naturais sem prejudicar informações didáticas ou musicais. Os padrões são decisões iniciais adaptáveis, não regras artísticas absolutas.
 
@@ -67,5 +67,30 @@ A mesma duração e os mesmos pontos inicial/final são preservados. O caso de g
 - A lógica está em `componentes/instrumentos/teclado/index.js` e já é acessível em notas-caindo e rolagem-por-mao. `articulation` contém `midi`, `attackTime`, `repeated`, `intensity` e `pulse`. Multiplique o brilho por `intensity` e aplique um realce proporcional a `pulse` sem mudar as barras, o áudio, as cores de mão ou `active`. O Canvas da demo já aplica os valores; outros renderizadores precisam dessa adaptação. Verifique o efeito no FPS final: ataques mais rápidos que a resolução temporal do vídeo não podem ser mostrados individualmente.
 - Use movimentos secundários quando houver função perceptiva ou didática, não como ornamentação obrigatória. Preserve o marcador de violão aprovado sem acrescentar vibração das cordas por padrão. Não altere variantes aprovadas de outros instrumentos.
 
+## Entradas escalonadas (stagger) e repouso visual (hold)
+
+Use stagger para conduzir o olhar por itens que devem ser vistos em sequência, e hold para dar tempo de leitura e compreensão. A aprovação é da técnica como opção reutilizável; a intensidade e a duração ideais serão avaliadas em cada vídeo.
+
+```js
+import { staggerAt, enterHoldExitAt } from './componentes/motion-graphics/index.js';
+
+// Cada item tem a mesma curva e duração, mas entra 0,23 s depois do anterior.
+const y = staggerAt(t, {
+  index: 2, interval: 0.23, start: 1, duration: 0.5,
+  from: 40, to: 0,
+});
+
+// Entrada suave de uma legenda explicativa, 2,5 s legível, saída suave.
+const opacity = enterHoldExitAt(t, {
+  start: 1, enterDuration: 0.5, holdDuration: 2.5, exitDuration: 0.5,
+  from: 0, to: 1,
+});
+```
+
+- Stagger: o intervalo padrão é 0,15 s, apenas um ponto de partida. Use zero para simultaneidade ou ajuste conforme a sequência, densidade e tempo total disponível. O último item termina em `start + (quantidade-1)*interval + duration`. Pode usar o preset title-out para saídas escalonadas. A função rejeita presets de tempo bloqueado.
+- Hold: o roteiro define `holdDuration` (inclusive zero). A função mantém exatamente o valor de chegada durante a pausa; `exitTo` permite saída para outro valor (padrão: valor inicial). A duração total é entrada + hold + saída. Para elementos que ficam até o corte sem animar a saída, use motionAt e conserve o quadro final.
+- Pause a camada que precisa ser lida, não toda a cena. Narração, indicadores de ritmo e demonstrações podem seguir normalmente. Não prolongue pausas em que não há informação a assimilar, nem invente movimentos apenas para evitar uma imagem estática.
+- Preserve os relógios e ataques musicais; essas funções são para elementos explicativos/decorativos independentes. Aplique no renderizador real e confira o resultado antes de reutilizar um acabamento visual como padrão.
+
 ## Validação
-Na raiz: `node exemplos/movimentos.js` para comparar amostras e `npm test` para verificar extremos, curvas, presets, precisão musical, golpe e compatibilidade com as transições anteriores. Sem dependências adicionais. Isto não constitui teste de renderização com ferramentas externas.
+Na raiz: `node exemplos/movimentos.js` para comparar amostras e `npm test` para verificar extremos, curvas, presets, precisão musical, golpe, stagger, hold e compatibilidade com as transições anteriores. Sem dependências adicionais. Isto não constitui teste de renderização com ferramentas externas.

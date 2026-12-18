@@ -92,6 +92,23 @@
           "preferencia": "Manter marcador de antecipação já aprovado; não adicionar vibração decorativa das cordas por padrão."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.3.0",
+      "avaliacaoGeral": "Uso de stagger e hold aprovado como opção flexível; ajustar conforme revisão nos próximos vídeos.",
+      "componentes": [
+        {
+          "id": "motion-graphics",
+          "variante": null,
+          "versao": "0.3.0",
+          "decisao": "aprovado",
+          "ajuste": "Avaliar a duração e intensidade em produções reais; evitar tanto excesso de movimento quanto imobilidade prolongada.",
+          "preferencia": "Escalonar entradas para guiar a atenção e manter informação estável pelo tempo necessário para leitura; preservar movimentos úteis e sincronização musical."
+        }
+      ]
     }
   ]
 }

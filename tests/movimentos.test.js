@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {curves, easedProgress, easeInOut, motionAt, motionPresets, resolveMotionCurve, impactAt} from '../componentes/motion-graphics/index.js';
+import {curves, easedProgress, easeInOut, motionAt, motionPresets, resolveMotionCurve, impactAt, staggerAt, enterHoldExitAt} from '../componentes/motion-graphics/index.js';
 import {crossfade} from '../componentes/transicoes/index.js';
 
 test('todas as curvas mantêm extremos, intervalo e monotonicidade', () => {
@@ -80,4 +80,39 @@ test('golpe converge para o contato no exato ataque musical e retorna', () => {
 test('transição existente mantém os mesmos valores', () => {
   assert.deepEqual(crossfade(0.5,0,2),{outgoing:0.84375,incoming:0.15625});
   assert.deepEqual(crossfade(2,0,2),{outgoing:0,incoming:1});
+});
+
+test('stagger escalona entradas sem alterar suas curvas ou durações', () => {
+  const opts={start:1,duration:.5,from:0,to:100,interval:.25};
+  assert.equal(staggerAt(1.25,{...opts,index:0}),75);
+  assert.equal(staggerAt(1.25,{...opts,index:1}),0);
+  assert.equal(staggerAt(1.75,{...opts,index:1}),100);
+  assert.equal(staggerAt(2,{...opts,index:2}),100);
+  assert.equal(staggerAt(1.25,{...opts,index:8,interval:0}),75);
+});
+test('stagger rejeita deslocamento de relógio musical e parâmetros inválidos', () => {
+  const opts={duration:1,from:0,to:1};
+  for (const [name,spec] of Object.entries(motionPresets)) {
+    if (spec.timeLocked) assert.throws(()=>staggerAt(.5,{...opts,preset:name,index:1}),RangeError);
+  }
+  for (const index of [-1,.5,NaN]) assert.throws(()=>staggerAt(.5,{...opts,index}),RangeError);
+  assert.throws(()=>staggerAt(.5,{...opts,interval:-.1}),RangeError);
+});
+test('hold mantém a informação imóvel até a saída programada', () => {
+  const opts={start:1,enterDuration:.5,holdDuration:2,exitDuration:.5,from:0,to:100,exitTo:-20};
+  assert.equal(enterHoldExitAt(0,opts),0);
+  assert.equal(enterHoldExitAt(1.25,opts),75);
+  for (const t of [1.5,2,2.5,3,3.5]) assert.equal(enterHoldExitAt(t,opts),100);
+  assert.equal(enterHoldExitAt(3.75,opts),70);
+  assert.equal(enterHoldExitAt(4,opts),-20);
+  assert.equal(enterHoldExitAt(5,opts),-20);
+  assert.equal(enterHoldExitAt(2,opts),100);
+});
+test('hold zero é permitido; durações inválidas não são', () => {
+  const opts={start:0,enterDuration:.5,holdDuration:0,exitDuration:.5,from:0,to:1};
+  assert.equal(enterHoldExitAt(.5,opts),1);
+  assert.equal(enterHoldExitAt(1,opts),0);
+  assert.throws(()=>enterHoldExitAt(.7,{...opts,holdDuration:-1}),RangeError);
+  assert.throws(()=>enterHoldExitAt(.7,{...opts,exitDuration:0}),RangeError);
+  assert.throws(()=>enterHoldExitAt(.7,{...opts,enterDuration:0}),RangeError);
 });

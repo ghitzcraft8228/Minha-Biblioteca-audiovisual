@@ -95,3 +95,31 @@ export function impactAt(t, {impactTime, approachDuration, recoveryDuration, res
   }
   return motionAt(t, {start:impactTime,duration:recoveryDuration,from:contact,to:rest,preset:'rebound',strength});
 }
+
+// Entradas/saídas em sequência, exclusivamente para elementos visuais não
+// vinculados ao relógio. Intervalo zero reproduz a entrada simultânea.
+export function staggerAt(t, {index = 0, interval = .15, start = 0, preset: presetName = 'title-in', ...motion}) {
+  resolveMotionCurve(presetName, motion.curve);
+  if (motionPresets[presetName].timeLocked) throw new RangeError('Não escalone eventos ligados ao relógio.');
+  if (!Number.isSafeInteger(index) || index < 0 || !Number.isFinite(interval) || interval < 0 || !Number.isFinite(start)) {
+    throw new RangeError('Parâmetros de escalonamento inválidos.');
+  }
+  return motionAt(t, {...motion, preset:presetName, start:start + index*interval});
+}
+
+// Entrada, pausa deliberada e saída de um atributo visual. O roteiro define
+// quanto tempo a informação precisa permanecer legível; não há hold universal.
+export function enterHoldExitAt(t, {start = 0, enterDuration, holdDuration, exitDuration, from, to, exitTo = from, strength = 1}) {
+  if (![t,start,enterDuration,holdDuration,exitDuration,from,to,exitTo,strength].every(Number.isFinite) ||
+      enterDuration <= 0 || holdDuration < 0 || exitDuration <= 0 || strength < 0 || strength > 1) {
+    throw new RangeError('Parâmetros de entrada/pausa/saída inválidos.');
+  }
+  const holdStart = start + enterDuration;
+  const exitStart = holdStart + holdDuration;
+  const end = exitStart + exitDuration;
+  if (![holdStart,exitStart,end].every(Number.isFinite)) throw new RangeError('Tempo inválido.');
+  if (t < holdStart) return motionAt(t, {start,duration:enterDuration,from,to,preset:'title-in',strength});
+  if (t < exitStart) return to;
+  if (t >= end) return exitTo;
+  return motionAt(t, {start:exitStart,duration:exitDuration,from:to,to:exitTo,preset:'title-out',strength});
+}
