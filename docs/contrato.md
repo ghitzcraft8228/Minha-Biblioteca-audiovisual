@@ -29,3 +29,7 @@ Apenas após aprovação do responsável pela biblioteca, marque a variante como
 - movimento com intenção, profundidade e acabamento quando adequados;
 - som e narração sincronizados, sem clipping, português brasileiro quando aplicável;
 - revisão de trechos críticos e arquivo final; não confundir teste unitário com teste visual.
+
+
+## Curvas de movimento
+Consulte [Padrão de movimentos](movimentos.md). As funções de movimento são determinísticas e recebem segundos; o preset define a curva e não altera os limites de tempo. As notas, legendas, batidas e outros eventos permanecem sob o relógio original. O renderizador aplica os valores calculados aos atributos visuais e mantém a intenção da cena. O núcleo não renderiza vídeo sozinho.

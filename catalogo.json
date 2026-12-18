@@ -50,9 +50,12 @@
       "nome": "Motion graphics",
       "caminho": "componentes/motion-graphics",
       "status": "logica_testavel",
-      "descricao": "Progresso, interpolação e suavização de movimento.",
-      "versao": "0.1.0",
-      "variantes": []
+      "descricao": "Progresso, interpolação e curvas reutilizáveis; presets por função, proteção do relógio musical e golpe ancorado no ataque.",
+      "versao": "0.2.0",
+      "variantes": [],
+      "documentacao": "docs/movimentos.md",
+      "demo": "exemplos/movimentos.js",
+      "testes": "tests/movimentos.test.js"
     },
     {
       "id": "transicoes",

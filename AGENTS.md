@@ -34,3 +34,14 @@
 Para tirar melodias de áudio ou vídeo autorizado, consulte componentes/audio/variantes/transcricao-musical/README.md. Confira FFmpeg e o ambiente com testar.py. Se faltar a instalação, use bash instalar.sh nessa pasta em Linux compatível. Verifique os resultados com a fonte antes de usar em aulas. Não publique áudio, pesos ou saídas pessoais.
 
 Para a linha vocal, consulte componentes/audio/variantes/rosvot/README.md e teste a variante experimental ROSVOT em ambiente separado. Compare a gravação e a voz isolada se necessário. Preserve o Basic Pitch para notas simultâneas. Confira o tom, as durações e a métrica antes da aula.
+
+
+## Padrão de movimento e sincronização
+
+- Consulte `docs/movimentos.md` e reutilize `componentes/motion-graphics/index.js` antes de criar curvas ou movimentar elementos. Selecione o preset pela função de cada elemento e use as preferências já registradas no curso. Não exija indicação manual de easing em cada cena.
+- Elementos que codificam tempo (notas caindo no piano roll, cursor musical, barra de progresso temporal) usam movimento linear e o relógio original. Não altere BPM, ataques, durações, posição da nota no instante do ataque ou sincronização com áudio para melhorar a estética. Animações decorativas ficam separadas.
+- Para títulos/ícones que entram, comece com ease-out; para saídas, ease-in; para deslocamento de objetos e câmera que começa e termina parada, ease-in-out. Quedas estilizadas podem usar ease-in. Ajuste duração, percurso e intensidade conforme a função e o roteiro.
+- Nos movimentos físicos de instrumentos, fixe o contato no tempo do ataque musical; a aproximação pode acelerar e o retorno desacelerar. Use impactAt quando adequado. Não trate a curva como simulação física real nem modifique o áudio.
+- Evite suavização indiscriminada, deformações e movimentos distrativos. Cortes secos, deslocamentos constantes e movimentos abruptos são válidos quando intencionais. Exceções estéticas não podem distorcer informações temporais.
+- Verifique o uso das curvas no renderizador efetivamente escolhido; não declare integração automática se o componente não foi importado ou adaptado. Confira a cena de amostra, o sincronismo e o resultado exportado.
+- No curso de animação, após estudar uma técnica, avalie se cabe uma regra permanente ou código reutilizável; proponha a integração e, após aprovação, implemente, teste, documente e registre o commit. Não converta todo conceito artístico em uma restrição rígida.

@@ -1,7 +1,14 @@
-# Motion graphics
+# Motion graphics — lógica v0.2.0
 
-Progresso, interpolação e suavização de movimento.
+Progresso, interpolação e suavização de movimento, com seleção de curva por função do elemento.
 
-Status inicial: lógica implementada; nenhuma variante visual aprovada.
+- `progress(t,start,duration)`, `interpolate(a,b,p)` e `easeInOut(p)` preservam o comportamento anterior.
+- `linear(p)`, `easeIn(p)`, `easeOut(p)`, `curves` e `easedProgress(p,curve,strength)` oferecem curvas normalizadas.
+- `motionPresets` e `resolveMotionCurve(preset,override)` selecionam curvas por função; elementos temporais não aceitam curvas não lineares.
+- `motionAt(t,options)` calcula uma posição, escala, opacidade ou ângulo a partir de tempo, duração, extremos e preset.
+- `impactAt(t,options)` anima um golpe simples preservando o instante de contato.
 
-Não há imposição de 2D, 3D ou estilo. Registre novas variantes segundo docs/contrato.md e atualize catalogo.json.
+Consulte [as regras e os exemplos](../../docs/movimentos.md).
+Execute `node exemplos/movimentos.js` e `npm test` na raiz.
+
+Status: lógica testada, sem variante visual imposta nem integração automática com todos os renderizadores. Implementação local sem dependências adicionais nem assets externos.

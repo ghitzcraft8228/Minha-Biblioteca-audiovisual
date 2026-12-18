@@ -5,7 +5,7 @@ Biblioteca reutilizável de componentes para produzir animações e videoaulas c
 ## O que já existe
 - Um núcleo de tempo e eventos sincronizáveis com vídeo e áudio.
 - Comportamento básico reutilizável de teclado (notas), bateria (peças/batidas) e violão (cordas/casas).
-- Funções básicas de movimento, transição e legendas.
+- [Curvas de movimento e presets automáticos](docs/movimentos.md), transições e legendas. A sincronização musical permanece independente da suavização.
 - Catálogo, instruções de uso para agentes, critérios de qualidade, exemplo e testes automatizados.
 
 **Importante:** a versão inicial contém a lógica dos componentes, não modelos 3D, imagens finais, renderizador de MP4 ou biblioteca de sons. A aparência deverá ser criada e aprovada antes de virar um recurso visual definitivo. As categorias marcadas como planejadas são espaços organizados para futuras contribuições.
@@ -22,6 +22,7 @@ Requer Node.js 20+ para a lógica; não precisa instalar pacotes.
 ```sh
 npm test
 npm run demo
+node exemplos/movimentos.js
 ```
 Os exemplos geram dados de animação; a integração com HyperFrames, Remotion, Three.js, FFmpeg ou outros renderizadores será feita conforme as necessidades reais de produção.
 
