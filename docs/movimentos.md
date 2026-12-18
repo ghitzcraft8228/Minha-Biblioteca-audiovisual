@@ -92,5 +92,17 @@ const opacity = enterHoldExitAt(t, {
 - Pause a camada que precisa ser lida, não toda a cena. Narração, indicadores de ritmo e demonstrações podem seguir normalmente. Não prolongue pausas em que não há informação a assimilar, nem invente movimentos apenas para evitar uma imagem estática.
 - Preserve os relógios e ataques musicais; essas funções são para elementos explicativos/decorativos independentes. Aplique no renderizador real e confira o resultado antes de reutilizar um acabamento visual como padrão.
 
+## Ritmo de compreensão e sincronização com a gravação
+
+Preferência reforçada na aula de ritmo: a comparação prática ainda avançava rápido demais. Os exemplos silenciosos ou com tempos ilustrativos não servem para calibrar uma duração-padrão. A duração precisa vir da gravação real e da dificuldade de cada ideia.
+
+1. Escreva o roteiro com intenção didática e indique onde a imagem entra, o que o aluno precisa observar e onde a compreensão exige pausas.
+2. Finalize a narração e preserve sua versão. Confira transcrição, pronúncia e divisão por ideia, usando os tempos reais de frases/palavras (marcação manual ou a variante Whisper existente, com revisão). Não use somente a contagem de palavras ou a duração estimada do roteiro como relógio.
+3. Posicione o início, contato, revelação e fim de cada animação na linha do tempo da gravação. Dê ao aluno tempo para ver a informação aparecer, acompanhá-la e assimilá-la. Use hold quando a imagem precisa permanecer legível. Se não houver tempo suficiente, ajuste a gravação/pausa ou a densidade do conteúdo e recalcule as marcações; não acelere a locução para caber.
+4. Em demonstrações musicais, preserve pausas na fala para escutar o instrumento, os ataques, o BPM e as durações originais. Os indicadores de tempo continuam sincronizados durante o silêncio; apenas as camadas explicativas podem entrar ou repousar.
+5. Reveja a exportação ouvindo a gravação definitiva e sem consultar o roteiro. Cheque alinhamento e tempo de compreensão das cenas mais densas, preferencialmente também no celular. Ajuste os trechos rápidos ou longos demais e confira novamente. Se trocar a narração, revalide todas as âncoras afetadas.
+
+Pausas antes de revelar uma resposta podem criar expectativa; pausas depois de explicações complexas dão tempo de processamento; pausas durante uma execução deixam o som em primeiro plano. Não há duração universal e não é necessário preencher todo silêncio.
+
 ## Validação
 Na raiz: `node exemplos/movimentos.js` para comparar amostras e `npm test` para verificar extremos, curvas, presets, precisão musical, golpe, stagger, hold e compatibilidade com as transições anteriores. Sem dependências adicionais. Isto não constitui teste de renderização com ferramentas externas.

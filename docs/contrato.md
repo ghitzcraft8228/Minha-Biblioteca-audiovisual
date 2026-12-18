@@ -29,6 +29,7 @@ Apenas após aprovação do responsável pela biblioteca, marque a variante como
 - hierarquia visual, espaços de respiro, contraste de texto, tipografia e consistência de cores/papéis entre cenas; consulte [Direção de arte](direcao-de-arte.md);
 - movimento com intenção, profundidade e acabamento quando adequados;
 - som e narração sincronizados, sem clipping, português brasileiro quando aplicável;
+- marcações visuais conferidas contra a gravação definitiva e pausas suficientes para assimilação; não estimar ritmo somente pelo texto nem exceder a velocidade de leitura necessária; veja [Ritmo de compreensão](movimentos.md#ritmo-de-compreensão-e-sincronização-com-a-gravação);
 - revisão de trechos críticos e arquivo final; não confundir teste unitário com teste visual.
 
 

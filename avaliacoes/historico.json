@@ -126,6 +126,23 @@
           "preferencia": "Hierarquia visual, composição com respiro, paleta funcional e contraste, tipografia por papel, profundidade útil e consistência estética entre cenas. Priorizar demonstrações visuais no curso de animação."
         }
       ]
+    },
+    {
+      "data": "2026-12-18",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.3.0",
+      "avaliacaoGeral": "Preferência reforçada: a demonstração de pausas ainda ficou rápida para compreender, embora a sincronização das produções em geral agrade.",
+      "componentes": [
+        {
+          "id": "motion-graphics",
+          "variante": null,
+          "versao": "0.3.0",
+          "decisao": "melhorar",
+          "ajuste": "Evitar usar o tempo acelerado dos exemplos como padrão; revisar a compreensão ouvindo a gravação final e ampliar pausas quando necessário.",
+          "preferencia": "Alinhar movimentos à gravação definitiva e respeitar o tempo de assimilação, sem duração fixa nem preenchimento obrigatório de silêncios."
+        }
+      ]
     }
   ]
 }
