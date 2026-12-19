@@ -194,6 +194,14 @@
           "preferencia": "Priorizar a versão expressiva da voz clonada aprovada, com entonação, pausas e ênfases naturais, quando houver narração e referência autorizada; processamento local sem créditos de TTS."
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "violao",
+      "video": "Cai, Cai Balão • Preparação do acompanhamento",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Conjunto a melhorar. Nenhum componente aprovado nesta revisão. Ajustes específicos em aberto.",
+      "componentes": []
     }
   ]
 }

@@ -60,6 +60,14 @@
           "status": "aprovado",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/arpejos"
+        },
+        {
+          "id": "conexoes",
+          "nome": "Conexões horizontais com antecipação e grade binária",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/conexoes"
         }
       ]
     },
