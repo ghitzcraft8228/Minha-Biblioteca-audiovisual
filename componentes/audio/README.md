@@ -2,6 +2,8 @@
 
 Efeitos, narração, trilhas e sincronização com licenças.
 
-Status inicial: categoria planejada; nenhum recurso implementado.
+- [Qwen3-TTS Base: voz clonada PT-BR](variantes/qwen-clonagem-pt-br) — preferência aprovada para narração, mediante referência autorizada privada e revisão da fala.
+- [Transcrição musical local](variantes/transcricao-musical) — experimental.
+- [ROSVOT](variantes/rosvot) — melodia cantada, experimental.
 
-Não há imposição de 2D, 3D ou estilo. Registre novas variantes segundo docs/contrato.md e atualize catalogo.json.
+Não publique voz, áudio ou dados privados. Não há imposição de ferramenta ou estilo. Registre variantes conforme docs/contrato.md e atualize catalogo.json.
