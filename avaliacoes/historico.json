@@ -219,6 +219,23 @@
           "preferencia": "Incluir tablatura sincronizada e retomar o violão em perspectiva com sensação de profundidade do modelo Arpejos."
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "violao",
+      "video": "Cai, Cai Balão • Construção das baixarias",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Esclarecimento sobre a primeira versão. Refazer a apresentação do compasso.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "conexoes",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "O ajuste solicitado no alto da tela é a indicação do compasso.",
+          "preferencia": null
+        }
+      ]
     }
   ]
 }

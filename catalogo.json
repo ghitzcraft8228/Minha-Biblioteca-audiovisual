@@ -68,6 +68,14 @@
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/conexoes"
+        },
+        {
+          "id": "perspectiva",
+          "nome": "Violão 3D com tablatura e contagem binária",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/perspectiva"
         }
       ]
     },
