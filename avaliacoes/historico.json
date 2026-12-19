@@ -177,6 +177,23 @@
           "preferencia": "Planejar pelo objetivo da cena; prototipar cenas críticas; comparar A/B quando útil; revisar hierarquia, tempo de compreensão, movimento, acabamento, envolvimento, precisão e sincronismo; reutilizar aprendizados com contexto e exceções."
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "geral",
+      "video": null,
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Aprovada a voz PT-BR obtida por clonagem no Qwen3-TTS Base em execução local como preferência de narração. Sem publicação da referência, transcrição, perfil ou áudio.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": "qwen-clonagem-pt-br",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "Manter a referência em armazenamento privado e revisar cada trecho. Possível imprecisão em amostra mais longa; não foi indicada preferência específica entre os modos ICL e x-vector.",
+          "preferencia": "Priorizar a voz clonada aprovada quando houver narração e referência autorizada; processamento local sem créditos de TTS. Alternativas apenas quando adequadas."
+        }
+      ]
     }
   ]
 }
