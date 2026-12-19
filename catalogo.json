@@ -145,12 +145,12 @@
         },
         {
           "id": "qwen-clonagem-pt-br",
-          "nome": "Narração PT-BR com voz clonada local",
+          "nome": "Narração PT-BR com voz clonada local — interpretação expressiva",
           "versao": "0.1.0",
           "status": "aprovado",
           "caminho": "componentes/audio/variantes/qwen-clonagem-pt-br",
           "demo": "componentes/audio/variantes/qwen-clonagem-pt-br/gerar.py",
-          "preferencia": "Quando houver narração e referência privada autorizada; revisar sotaque, pronúncia, expressividade e ritmo. Modos ICL e x-vector testados, sem escolha específica."
+          "preferencia": "Versão expressiva aprovada: ICL (referência privada autorizada + transcrição fiel), com entonação, pausas e ênfases naturais. X-vector é alternativa. Usar quando houver narração e revisar cada trecho."
         }
       ]
     },
