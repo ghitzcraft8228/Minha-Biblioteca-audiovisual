@@ -253,6 +253,23 @@
           "preferencia": "Usar só a tablatura ao explicar um trecho a tocar, teclado para ilustrar alturas e notas dos acordes sem execução imediata e violão ampliado nas execuções. Evitar caixas de notas."
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "violao",
+      "video": "Cai, Cai Balão • Construção das baixarias",
+      "revisao": "0.3.0",
+      "avaliacaoGeral": "A alternância entre tablatura e piano favoreceu a explicação. As execuções comparativas ficaram próximas demais para distinguir cada versão.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "vozes",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Nas próximas comparações, inserir uma pausa breve entre versões, mantendo o andamento de cada execução. Destacar o trecho do baixo que varia.",
+          "preferencia": "Manter a tablatura para preparar a execução e o piano para ilustrar as notas. A cada versão, acrescentar uma miniatura numerada só do trecho que muda. Manter as anteriores visíveis para comparação e destacar a versão em execução."
+        }
+      ]
     }
   ]
 }
