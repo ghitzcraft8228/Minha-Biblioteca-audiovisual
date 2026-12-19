@@ -202,6 +202,23 @@
       "revisao": "0.1.0",
       "avaliacaoGeral": "Conjunto a melhorar. Nenhum componente aprovado nesta revisão. Ajustes específicos em aberto.",
       "componentes": []
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "violao",
+      "video": "Cai, Cai Balão • Construção das baixarias",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Animação bem recebida, com ajustes visuais pendentes. Sem aprovação de nova variante.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "conexoes",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Rever a combinação do braço horizontal com o indicador saltitante e melhorar a apresentação do tempo na parte superior. Confirmar qual elemento temporal deve mudar.",
+          "preferencia": "Incluir tablatura sincronizada e retomar o violão em perspectiva com sensação de profundidade do modelo Arpejos."
+        }
+      ]
     }
   ]
 }
