@@ -1,6 +1,6 @@
 # Instruções permanentes — Biblioteca audiovisual
 
-- Leia README.md, catalogo.json e docs/contrato.md antes de criar uma produção ou modificar componentes.
+- Leia README.md, catalogo.json e docs/contrato.md antes de criar uma produção ou modificar componentes. Em produções audiovisuais, consulte também docs/revisao-de-producao.md.
 - Reutilize a lógica, recursos e variantes existentes antes de reconstruir do zero. Não presuma que uma versão visual existe quando o catálogo informa apenas lógica ou planejamento.
 - As categorias são funcionais (teclado, bateria, violão etc.). Nunca imponha 2D, 3D, anime ou outra aparência como padrão. Pergunte ou proponha opções quando a direção visual ainda não estiver decidida.
 - Separe comportamento musical, tempo e dados da aparência/renderização. Preserve as interfaces existentes; alterações incompatíveis exigem nova versão e documentação.
@@ -22,6 +22,14 @@
 - No curso de acompanhamento ao piano, Remotion é uma preferência para explicações conceituais, teclado ilustrativo e grades rítmicas, não uma obrigação. Para demonstrações musicais, execução de trechos ou músicas completas e exercícios para tocar junto, preserve a referência visual aprovada de piano roll com notas caindo; MIDIVisualizer é uma opção preferida, mas qualquer renderizador capaz de reproduzir o resultado com precisão pode ser utilizado. Sincronize barras, duração real das notas, áudio e teclas; mão esquerda verde, direita roxa, melodia de referência laranja quando separada. Motion Canvas e outras soluções seguem disponíveis para explicações.
 - Antes de produzir cada aula de piano baseada em repertório, localize uma partitura confiável e legalmente utilizável, registre a fonte e confira melodia, métrica, ritmo, anacruse e compatibilidade com a cifra. Documente transposição ou simplificação. Se não conseguir validar a partitura, informe a pendência e não invente a transcrição.
 - Para violão, consulte exemplos/leitura-violao. Considere VexFlow para a pauta, alphaTab para a tablatura e SVGuitar para diagramas de acordes.
+
+## Direção, comparação e revisão de produção
+
+- Consulte [docs/revisao-de-producao.md](docs/revisao-de-producao.md) antes do planejamento e novamente na revisão. Defina o que o espectador precisa perceber, compreender, sentir ou executar em cada cena; selecione a técnica pela função, não pela complexidade ou preferência automática.
+- Valide cenas críticas por amostra antes da renderização completa, respeitando as aprovações intermediárias combinadas. Compare A/B quando houver dúvida real: mantenha conteúdo, eventos, tempo e áudio equivalentes quando pertinentes; isole o aspecto avaliado e escolha pelo objetivo. Reutilize soluções aprovadas; não imponha comparação em toda cena.
+- Faça uma revisão crítica antes de concluir a entrega: diagnóstico de hierarquia/confusão, ritmo de compreensão, física/aceleração/intenção, composição/acabamento, envolvimento, precisão/continuidade e sincronismo/áudio conforme aplicáveis. Inspecione a exportação real e combine verificações técnicas com revisão visual/auditiva disponível. Não declare aprovado o que não verificou; indique limitações.
+- Localize problemas por cena/tempo e evidência, corrija a causa sem modificar partes aprovadas e confira novamente os pontos alterados após exportar. Registre no histórico aprendizados recorrentes ou reutilizáveis com contexto, âmbito e exceções; considere componentes/testes para lógica determinística e documentação para decisões artísticas. Não converta toda correção em regra rígida ou promova variantes sem autorização.
+- A investigação de alternativas de narração permanece pendente; não adote um TTS novo como padrão por causa desta etapa de revisão. Preserve as regras de autorização, custo e PT-BR.
 
 ## Avaliação de cada vídeo
 
