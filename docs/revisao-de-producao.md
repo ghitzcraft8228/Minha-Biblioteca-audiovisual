@@ -55,4 +55,4 @@ Use critérios aplicáveis à cena. Priorize erros factuais, sincronismo, legibi
 - Possível aprendizado reutilizável e âmbito (curso/variante/geral):
 - Aprovação do responsável, quando pertinente:
 
-O relatório é proporcional à complexidade do vídeo. Não publique dados pessoais, narrações privadas ou arquivos pesados; registre apenas a síntese técnica necessária. Não há preferência definitiva de ferramenta para a narração decorrente desta aula: a investigação de vozes continua pendente e nenhuma foi aprovada por este documento.
+O relatório é proporcional à complexidade do vídeo. Não publique dados pessoais, narrações privadas ou arquivos pesados; registre apenas a síntese técnica necessária. A revisão por si só não determina a ferramenta de narração. Em teste posterior, foi aprovada a preferência pela voz clonada em Qwen3-TTS Base; consulte [o fluxo reutilizável](../componentes/audio/variantes/qwen-clonagem-pt-br/README.md). A escolha permanece contextual e requer revisão auditiva, autorização e referência privada.
