@@ -236,6 +236,23 @@
           "preferencia": null
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "violao",
+      "video": "Cai, Cai Balão • Construção das baixarias",
+      "revisao": "0.2.0",
+      "avaliacaoGeral": "Preservar a tablatura e a narração expressiva da segunda versão. Ajustar o instrumento, a antecipação de ataques simultâneos e a ilustração das alturas.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "perspectiva",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Melhorar o acabamento do violão. Dividir o indicador em três para ataques simultâneos e reuni-los para o baixo seguinte.",
+          "preferencia": "Usar só a tablatura ao explicar um trecho a tocar, teclado para ilustrar alturas e notas dos acordes sem execução imediata e violão ampliado nas execuções. Evitar caixas de notas."
+        }
+      ]
     }
   ]
 }
