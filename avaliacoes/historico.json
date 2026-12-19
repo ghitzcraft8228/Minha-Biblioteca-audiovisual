@@ -160,6 +160,23 @@
           "preferencia": "Demonstração de conceitos abstratos, metáforas visuais que representem mecanismos, revelação progressiva quando útil e redução da sobrecarga sem ocultar informação necessária. Preferir alternativa simples se produzir o mesmo entendimento."
         }
       ]
+    },
+    {
+      "data": "2026-12-19",
+      "curso": "geral",
+      "video": null,
+      "revisao": "1.0.0",
+      "avaliacaoGeral": "Aprovado o fluxo de direção, comparação contextual, revisão crítica antes da exportação/entrega e aprendizado contínuo da produção audiovisual. Não é aprovação de uma variante visual, ferramenta específica ou nova voz.",
+      "componentes": [
+        {
+          "id": "modelos-de-video",
+          "variante": null,
+          "versao": null,
+          "decisao": "aprovado",
+          "ajuste": "Incluir diagnóstico por cena/tempo, correção localizada, rechecagem do arquivo exportado e registro de problemas recorrentes, sem promover uma variante nem impor técnica universal.",
+          "preferencia": "Planejar pelo objetivo da cena; prototipar cenas críticas; comparar A/B quando útil; revisar hierarquia, tempo de compreensão, movimento, acabamento, envolvimento, precisão e sincronismo; reutilizar aprendizados com contexto e exceções."
+        }
+      ]
     }
   ]
 }
