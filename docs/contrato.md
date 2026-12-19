@@ -30,7 +30,7 @@ Apenas após aprovação do responsável pela biblioteca, marque a variante como
 - movimento com intenção, profundidade e acabamento quando adequados;
 - som e narração sincronizados, sem clipping, português brasileiro quando aplicável;
 - marcações visuais conferidas contra a gravação definitiva e pausas suficientes para assimilação; não estimar ritmo somente pelo texto nem exceder a velocidade de leitura necessária; veja [Ritmo de compreensão](movimentos.md#ritmo-de-compreensão-e-sincronização-com-a-gravação);
-- revisão de trechos críticos e arquivo final; não confundir teste unitário com teste visual.
+- revisão de trechos críticos e arquivo final; diagnosticar problemas concretos, corrigir e verificar novamente; não confundir teste unitário com teste visual nem declarar critérios não verificados como aprovados. Consulte [Direção, revisão e aperfeiçoamento](revisao-de-producao.md).
 
 
 ## Curvas de movimento
