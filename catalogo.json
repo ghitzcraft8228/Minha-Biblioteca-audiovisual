@@ -84,6 +84,14 @@
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/vozes"
+        },
+        {
+          "id": "confronto",
+          "nome": "Recortes de tablatura e mapa de prática em 2/4",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/confronto"
         }
       ]
     },
