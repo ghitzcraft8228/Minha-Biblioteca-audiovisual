@@ -3,6 +3,7 @@
 Biblioteca reutilizável de componentes para produzir animações e videoaulas com ChatGPT e Codex. **A organização é pela função, nunca pelo estilo.** Teclado, bateria e violão podem receber versões 2D, 2.5D, 3D ou outras aparências conforme cada projeto.
 
 ## O que já existe
+- [Narração PT-BR com clonagem local no Qwen3-TTS Base](componentes/audio/variantes/qwen-clonagem-pt-br): voz aprovada como preferência quando houver referência autorizada, sem créditos de TTS. Mantenha a referência e os áudios privados; revise interpretação e pronúncia antes de sincronizar.
 - Um núcleo de tempo e eventos sincronizáveis com vídeo e áudio.
 - Comportamento básico reutilizável de teclado (notas), bateria (peças/batidas) e violão (cordas/casas).
 - [Curvas de movimento e presets automáticos](docs/movimentos.md), transições e legendas. A sincronização musical permanece independente da suavização.
