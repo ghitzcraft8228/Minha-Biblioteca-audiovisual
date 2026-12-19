@@ -142,6 +142,15 @@
           "status": "experimental",
           "caminho": "componentes/audio/variantes/rosvot",
           "demo": "componentes/audio/variantes/rosvot/testar.py"
+        },
+        {
+          "id": "qwen-clonagem-pt-br",
+          "nome": "Narração PT-BR com voz clonada local",
+          "versao": "0.1.0",
+          "status": "aprovado",
+          "caminho": "componentes/audio/variantes/qwen-clonagem-pt-br",
+          "demo": "componentes/audio/variantes/qwen-clonagem-pt-br/gerar.py",
+          "preferencia": "Quando houver narração e referência privada autorizada; revisar sotaque, pronúncia, expressividade e ritmo. Modos ICL e x-vector testados, sem escolha específica."
         }
       ]
     },
@@ -276,6 +285,18 @@
       "custo": "Gratuito para execução local; custo de computação e assets separado.",
       "limites": "Biblioteca 3D, não produz por si só um MP4 final. Qualidade de modelos, geometria, desempenho e renderizador devem ser verificados.",
       "status": "referenciado"
+    },
+    {
+      "nome": "Qwen3-TTS Base",
+      "repositorio": "https://github.com/QwenLM/Qwen3-TTS",
+      "documentacao": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "uso": "Narração PT-BR por clonagem autorizada de voz em processamento local.",
+      "licenca": "Consultar licença do modelo, código e direitos da referência antes de uso comercial.",
+      "versao_testada": "qwen-tts 0.1.1 / 12Hz-1.7B-Base",
+      "custo": "Execução local sem créditos de TTS; infraestrutura e tempo à parte.",
+      "limites": "Modelo deve estar disponível localmente; precisa de CPU, memória e referência autorizada. Sotaque e pronúncia exigem revisão; não garante controle de emoção.",
+      "status": "demonstracao_realizada",
+      "exemplo": "componentes/audio/variantes/qwen-clonagem-pt-br"
     }
   ]
 }
