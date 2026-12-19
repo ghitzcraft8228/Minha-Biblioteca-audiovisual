@@ -1,6 +1,6 @@
 # Narração PT-BR — clonagem local com Qwen3-TTS Base (v0.1.0)
 
-**Preferência aprovada para videoaulas narradas**, quando a referência autorizada estiver disponível e o resultado passar pela revisão. Não é uma obrigação para todo vídeo: não gere narração quando ela não for necessária. Vozes genéricas e outras ferramentas continuam disponíveis.
+**Preferência aprovada para videoaulas narradas: versão expressiva, gerada com ICL (referência + transcrição fiel)**, quando a referência autorizada estiver disponível e o resultado passar pela revisão. Não é uma obrigação para todo vídeo: não gere narração quando ela não for necessária. Vozes genéricas e outras ferramentas continuam disponíveis.
 
 ## Configuração
 - Qwen3-TTS-12Hz-1.7B-Base (não VoiceDesign); `qwen-tts==0.1.1`, PyTorch/torchaudio 2.6.0 CPU, Python 3.12; parâmetros do teste: CPU, bfloat16, SDPA, 7 threads.
@@ -10,7 +10,7 @@
 
 ## Produção
 1. Escolha um trecho limpo de fala PT-BR (~10 segundos foi suficiente no teste), sem música, sobreposição de vozes ou ruído excessivo. Use apenas voz autorizada.
-2. Compare ICL (referência + transcrição fiel) e x-vector (referência sem transcrição) quando houver dúvida sobre fidelidade, sotaque ou interpretação. Ambos foram testados; o usuário aprovou a voz, sem indicar preferência entre esses dois modos.
+2. Priorize o resultado da amostra expressiva aprovada: use ICL (referência + transcrição fiel), com texto escrito para fala natural, variações de entonação, pausas intencionais e ênfases de acordo com o sentido. A amostra expressiva usou o mesmo prompt de clonagem ICL da amostra com transcrição; não existe um parâmetro `expressivo` específico nesse fluxo. Ajuste a interpretação por texto, referência e iteração auditiva, sem exagerar ou inserir emoção onde não cabe. X-vector (referência sem transcrição) permanece como alternativa, somente quando necessário.
 3. Gere a fala a partir de texto dividido em trechos de sentido completos; use pontuação, pausas e escolha de referência para orientar a interpretação. Não suponha controle garantido de emoção. Confira a pronúncia PT-BR, naturalidade, ritmo, ausência de cortes, ruído e clipping. Regere somente trechos problemáticos. A amostra mais longa apresentou possível imprecisão de pronúncia; não dispense a escuta.
 4. Una os trechos, finalize a gravação e marque os tempos reais da fala (por exemplo com Whisper ou marcação manual). A animação deve seguir a voz final, não o contrário. Preserve tempo para compreensão.
 
