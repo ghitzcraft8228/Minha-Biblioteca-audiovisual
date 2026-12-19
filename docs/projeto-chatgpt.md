@@ -17,3 +17,5 @@ Consulte também `docs/revisao-de-producao.md`: dirija cada cena pelo objetivo, 
 4. Revisão: comparar/validar amostras críticas quando útil, corrigir, conferir a exportação completa e registrar melhorias com suas condições de aplicação. Respeitar os marcos de aprovação combinados.
 
 O Projeto por si só não garante acesso ao GitHub, à execução de código ou ao renderizador. O agente que produzir o vídeo precisa ter acesso aos arquivos e ferramentas necessários naquele ambiente.
+
+Para vídeos com narração, priorize a voz PT-BR clonada e aprovada no Qwen3-TTS-12Hz-1.7B-Base, consultando AGENTS.md e componentes/audio/variantes/qwen-clonagem-pt-br/README.md. Recupere uma referência privada autorizada quando acessível; se não estiver, solicite-a. Não coloque a referência, seu conteúdo, os derivados nem os áudios pessoais no repositório público. Revise pronúncia e interpretação antes de sincronizar e use apenas alternativas adequadas quando necessário, sem consumir créditos pagos sem autorização.
