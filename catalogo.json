@@ -24,6 +24,14 @@
           "status": "experimental",
           "caminho": "componentes/instrumentos/teclado/variantes/rolagem-por-mao",
           "demo": "componentes/instrumentos/teclado/variantes/rolagem-por-mao/exemplo.js"
+        },
+        {
+          "id": "percurso-cromatico",
+          "nome": "Percurso cromático no teclado",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "caminho": "componentes/instrumentos/teclado/variantes/percurso-cromatico",
+          "demo": "componentes/instrumentos/teclado/variantes/percurso-cromatico/exemplo.js"
         }
       ]
     },
