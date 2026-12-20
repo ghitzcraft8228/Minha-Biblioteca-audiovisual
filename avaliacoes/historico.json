@@ -270,6 +270,23 @@
           "preferencia": "Manter a tablatura para preparar a execução e o piano para ilustrar as notas. A cada versão, acrescentar uma miniatura numerada só do trecho que muda. Manter as anteriores visíveis para comparação e destacar a versão em execução."
         }
       ]
+    },
+    {
+      "data": "2026-12-20",
+      "curso": "piano",
+      "video": "nivel-2-aula-2-marcha-soldado",
+      "revisao": "1",
+      "avaliacaoGeral": "Refazer a edição preservando a base musical. Aplicar as atualizações de voz e direção audiovisual da biblioteca.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": "qwen-clonagem-pt-br",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Recuperar a referência expressiva aprovada e usar ICL local na nova edição em vez da voz substituta.",
+          "preferencia": "Usar a interpretação expressiva aprovada nas aulas de piano."
+        }
+      ]
     }
   ]
 }
