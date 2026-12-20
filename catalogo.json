@@ -32,6 +32,13 @@
           "status": "experimental",
           "caminho": "componentes/instrumentos/teclado/variantes/percurso-cromatico",
           "demo": "componentes/instrumentos/teclado/variantes/percurso-cromatico/exemplo.js"
+        },
+        {
+          "id": "funcao-do-baixo",
+          "nome": "Função do baixo e antecipação de cifra",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "caminho": "componentes/instrumentos/teclado/variantes/funcao-do-baixo"
         }
       ]
     },
