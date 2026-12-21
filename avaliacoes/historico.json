@@ -287,6 +287,23 @@
           "preferencia": "Usar a interpretação expressiva aprovada nas aulas de piano."
         }
       ]
+    },
+    {
+      "data": "2026-12-21",
+      "curso": "violao",
+      "video": "Mágica • Acompanhamento de violão",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Manter a execução, a tablatura e o áudio. Ajustar a apresentação do acorde.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "fluxo",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Exibir o shape junto à cifra do acorde atual.",
+          "preferencia": "Nos vídeos de acompanhamento do curso de violão, mostrar o diagrama da posição usada junto ao nome do acorde e atualizá-lo em cada troca harmônica."
+        }
+      ]
     }
   ]
 }

@@ -115,6 +115,14 @@
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/fluxo"
+        },
+        {
+          "id": "shapes",
+          "nome": "Diagramas de acordes para acompanhamento com SVGuitar",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/shapes"
         }
       ]
     },
