@@ -321,6 +321,23 @@
           "preferencia": "No X, somente a percussão seca. Manter diagramas com tablatura horizontal."
         }
       ]
+    },
+    {
+      "data": "2026-12-21",
+      "curso": "violao",
+      "video": "Mágica – refrão 96 BPM",
+      "revisao": "0.1.1",
+      "avaliacaoGeral": "Manter a execução do X na integração com a música completa.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "polegar",
+          "versao": "0.1.1",
+          "decisao": "nao_avaliado",
+          "ajuste": null,
+          "preferencia": "X seco sem nota simultânea bem avaliado para este arranjo. Preservar nas duas passagens."
+        }
+      ]
     }
   ]
 }
