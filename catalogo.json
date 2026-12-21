@@ -107,6 +107,14 @@
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/confronto"
+        },
+        {
+          "id": "fluxo",
+          "nome": "Tablatura contínua e antecipação de grupos em 2/4",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/fluxo"
         }
       ]
     },
