@@ -304,6 +304,23 @@
           "preferencia": "Nos vídeos de acompanhamento do curso de violão, mostrar o diagrama da posição usada junto ao nome do acorde e atualizá-lo em cada troca harmônica."
         }
       ]
+    },
+    {
+      "data": "2026-12-21",
+      "curso": "violao",
+      "video": "Mágica – refrão 96 BPM",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Corrigir a coincidência de notas com o ataque percussivo.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "polegar",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Abafar antes do X e excluir ataques simultâneos na tablatura e no áudio.",
+          "preferencia": "No X, somente a percussão seca. Manter diagramas com tablatura horizontal."
+        }
+      ]
     }
   ]
 }
