@@ -126,8 +126,8 @@
         },
         {
           "id": "polegar",
-          "nome": "Batida do polegar no segundo tempo em 2/4",
-          "versao": "0.1.0",
+          "nome": "Polegar em 2/4 com pausa das notas no ataque",
+          "versao": "0.1.1",
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/polegar"
