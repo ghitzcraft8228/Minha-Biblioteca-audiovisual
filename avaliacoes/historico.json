@@ -355,6 +355,23 @@
           "preferencia": "Somente Qwen expressivo aprovado. Em caso de indisponibilidade, preservar o projeto sem trocar a voz."
         }
       ]
+    },
+    {
+      "data": "2026-12-23",
+      "curso": "violao",
+      "video": "Mágica – tablatura em Lá maior",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Adaptar o próprio arranjo à afinação padrão. O áudio deve reproduzir as alturas da tablatura.",
+      "componentes": [
+        {
+          "id": "instrumentos-violao",
+          "variante": "posicoes-em-afinacao-padrao",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Reescrever baixos e posições de acorde fora da extensão antes de renderizar áudio e tablatura.",
+          "preferencia": "Violão de seis cordas em afinação padrão, com baixarias tocáveis no registro apresentado."
+        }
+      ]
     }
   ]
 }
