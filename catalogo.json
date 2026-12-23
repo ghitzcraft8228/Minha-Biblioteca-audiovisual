@@ -139,6 +139,14 @@
           "status": "experimental",
           "curso": "violao",
           "caminho": "componentes/instrumentos/violao/variantes/polegar"
+        },
+        {
+          "id": "posicoes-em-afinacao-padrao",
+          "nome": "Posições em afinação padrão com indicação de oitava",
+          "versao": "0.1.0",
+          "status": "experimental",
+          "curso": "violao",
+          "caminho": "componentes/instrumentos/violao/variantes/posicoes-em-afinacao-padrao"
         }
       ]
     },
