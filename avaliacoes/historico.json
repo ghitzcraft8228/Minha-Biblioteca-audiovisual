@@ -372,6 +372,39 @@
           "preferencia": "Violão de seis cordas em afinação padrão, com baixarias tocáveis no registro apresentado."
         }
       ]
+    },
+    {
+      "data": "2026-12-23",
+      "curso": "piano",
+      "video": "aula-unica-acompanhamento",
+      "revisao": "1.1",
+      "avaliacaoGeral": "Preservar a apresentação das execuções musicais. Nas próximas aulas, animar as explicações e preparar a passagem entre padrões.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": "teclado-pillow",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Estender o teclado animado às explicações de notas e acordes. Preservar a rolagem durante as músicas.",
+          "preferencia": "Iluminar as teclas em sincronia com a fala. Usar setas quando ajudarem a localizar a próxima tecla."
+        },
+        {
+          "id": "direcao-de-arte",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Substituir listas de tópicos por animações que mostrem o fenômeno descrito.",
+          "preferencia": "Representar visualmente o que varia e manter visível o que permanece igual."
+        },
+        {
+          "id": "modelos-de-video",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Inserir explicação breve e demonstração contada antes de executar cada novo padrão.",
+          "preferencia": "Comparar com o padrão anterior, esclarecer o número de ataques por compasso e mostrar quando cada mão toca."
+        }
+      ]
     }
   ]
 }
