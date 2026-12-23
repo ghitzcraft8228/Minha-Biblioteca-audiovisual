@@ -338,6 +338,23 @@
           "preferencia": "X seco sem nota simultânea bem avaliado para este arranjo. Preservar nas duas passagens."
         }
       ]
+    },
+    {
+      "data": "2026-12-22",
+      "curso": "piano",
+      "video": "aula-unica-acompanhamento",
+      "revisao": "1.0",
+      "avaliacaoGeral": "Narração substituta rejeitada. Manter a escolha expressiva para o curso.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": "piper-faber-pt-br",
+          "versao": "1.9.2",
+          "decisao": "reprovado",
+          "ajuste": "Substituir pelo Qwen3-TTS Base local em ICL expressivo. Excluir Kokoro das opções de narração.",
+          "preferencia": "Somente Qwen expressivo aprovado. Em caso de indisponibilidade, preservar o projeto sem trocar a voz."
+        }
+      ]
     }
   ]
 }

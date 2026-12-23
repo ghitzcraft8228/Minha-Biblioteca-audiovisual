@@ -29,5 +29,8 @@ Para x-vector, use `--modo xvector` e omita a transcrição. Ajuste `--threads`,
 
 O motor e os dois modos foram testados gerando áudio em 19/12/2026. O wrapper reutilizável teve sua sintaxe e o bloqueio de criação de sockets verificados; execute um trecho curto antes de produção completa.
 
-## Alternativas
-Se a clonagem não estiver disponível ou não passar na revisão: Chatterbox PT-BR local ou outra voz previamente validada; Kokoro como alternativa econômica quando a interpretação for adequada; ElevenLabs quando houver acesso, autorização e saldo sem custo adicional (não consumir créditos pagos sem aprovação). Se a identidade da voz for importante, não troque silenciosamente.
+## Piano
+No curso de piano, use exclusivamente Qwen3-TTS-12Hz-1.7B-Base local em ICL com a referência expressiva autorizada e transcrição fiel. Se indisponível ou reprovado na revisão, informe a pendência e preserve a montagem. Não use outra voz, nem provisoriamente.
+
+## Alternativas para outros cursos
+Se a clonagem não estiver disponível ou não passar na revisão: Chatterbox PT-BR local ou outra voz previamente validada; ElevenLabs quando houver acesso, autorização e saldo sem custo adicional (não consumir créditos pagos sem aprovação). Se a identidade da voz for importante, não troque silenciosamente.

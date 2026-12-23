@@ -229,7 +229,7 @@
           "status": "aprovado",
           "caminho": "componentes/audio/variantes/qwen-clonagem-pt-br",
           "demo": "componentes/audio/variantes/qwen-clonagem-pt-br/gerar.py",
-          "preferencia": "Versão expressiva aprovada: ICL (referência privada autorizada + transcrição fiel), com entonação, pausas e ênfases naturais. X-vector é alternativa. Usar quando houver narração e revisar cada trecho."
+          "preferencia": "No curso de piano, use exclusivamente Qwen3-TTS-12Hz-1.7B-Base local em ICL com a referência expressiva autorizada e transcrição fiel. Se indisponível ou reprovado na revisão, informe a pendência e preserve a montagem. Não use outra voz, nem provisoriamente. Versão expressiva aprovada: ICL (referência privada autorizada + transcrição fiel), com entonação, pausas e ênfases naturais. X-vector é alternativa. Usar quando houver narração e revisar cada trecho."
         }
       ]
     },
