@@ -575,6 +575,22 @@
           "preferencia": "A aparência do piano agradou. O teclado sozinho não esclareceu o objetivo das demonstrações."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Estudo visual v7 • direção para storyboard",
+      "avaliacaoGeral": "Retorno positivo sobre a direção visual v7. Usá-la como referência para storyboard estático. Sem promoção de componentes e sem autorização de renderização de vídeo.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "manter",
+          "preferencia": "Comparação simultânea, teclado com profundidade, trajetória das notas e encontro das mãos no mesmo eixo rítmico."
+        }
+      ]
     }
   ]
 }
