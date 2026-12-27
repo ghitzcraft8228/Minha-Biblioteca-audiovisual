@@ -558,6 +558,23 @@
           "preferencia": "Manter o foco no piano e mostrar a ação que a fala descreve. Prévia em vídeo só com autorização explícita."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Quadros v6 • páginas 1–8",
+      "avaliacaoGeral": "Revisar o ensino visual. Manter o acabamento com profundidade das teclas. Sem aprovação de componente ou vídeo.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Evitar sequências de telas quase idênticas do teclado. Mostrar a relação entre posições e o tempo de execução, com comparações simultâneas e foco no gesto que muda.",
+          "preferencia": "A aparência do piano agradou. O teclado sozinho não esclareceu o objetivo das demonstrações."
+        }
+      ]
     }
   ]
 }
