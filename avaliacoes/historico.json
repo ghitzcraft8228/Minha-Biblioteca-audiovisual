@@ -422,6 +422,23 @@
           "preferencia": "Na comparação de levadas, manter a mesma guia em flauta, trecho, andamento e volume. Reservar a base isolada para treino complementar."
         }
       ]
+    },
+    {
+      "data": "2026-12-26",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia 2",
+      "avaliacaoGeral": "Prévia genérica rejeitada por não demonstrar as técnicas no repertório da aula.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Usar a frase vocal real como referência para as variações de acompanhamento.",
+          "preferencia": "Comparar as técnicas planejadas sobre o mesmo trecho do repertório. Uma melodia inventada não substitui essa aplicação."
+        }
+      ]
     }
   ]
 }
