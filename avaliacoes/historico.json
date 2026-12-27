@@ -473,6 +473,23 @@
           "preferencia": "Prioridade para repertório previamente selecionado, dificuldade harmônica adequada, técnica-alvo e fonte musical verificável."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia visual Am–F v1",
+      "avaliacaoGeral": "Manter a apresentação das notas e a passagem para o piano roll. A animação explicativa ficou um pouco lenta.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Encurtar transições e esperas dos destaques visuais sem apressar a execução musical.",
+          "preferencia": "Preservar a indicação das teclas, a seta de deslocamento e a comparação das duas mãos."
+        }
+      ]
     }
   ]
 }
