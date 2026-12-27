@@ -541,6 +541,23 @@
           "preferencia": "Usar quadros sucessivos com causa e efeito. Reduzir a dependência de blocos e painéis."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Estudo visual v5 • correção da orientação v4",
+      "avaliacaoGeral": "A orientação de usar violão na v4 foi um erro de interpretação. Retirar o violão das explicações de piano. Quadros restantes ainda sem aprovação.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Explicar o arpejo diretamente no teclado. Substituir os eixos cruzados do acorde F por estados sucessivos no mesmo teclado, com uma ação clara por vez. Distinguir cifra F de indicação de intensidade.",
+          "preferencia": "Manter o foco no piano e mostrar a ação que a fala descreve. Prévia em vídeo só com autorização explícita."
+        }
+      ]
     }
   ]
 }
