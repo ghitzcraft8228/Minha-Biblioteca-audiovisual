@@ -439,6 +439,23 @@
           "preferencia": "Comparar as técnicas planejadas sobre o mesmo trecho do repertório. Uma melodia inventada não substitui essa aplicação."
         }
       ]
+    },
+    {
+      "data": "2026-12-26",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia 3",
+      "avaliacaoGeral": "A escolha do repertório deve depender da disponibilidade de partitura verificável. Prévia com outra música ainda não avaliada.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Confirmar a fonte musical antes de definir a música da aula e produzir a comparação; se não houver fonte utilizável, selecionar outra música adequada.",
+          "preferencia": "Repertório com melodia verificável e técnicas aplicadas diretamente às frases reais."
+        }
+      ]
     }
   ]
 }
