@@ -524,6 +524,23 @@
           "preferencia": "Partir do som simples, experimentar mudança, explicar o efeito, praticar em voltas e retirar as pistas. Alterações musicais dependem de aprovação."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Quadros estáticos v4",
+      "avaliacaoGeral": "Descartar a direção visual dos quadros v4. Manter o roteiro em revisão e aguardar aprovação explícita antes de renderizar.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Mostrar a transformação do gesto narrado no instrumento. Usar o violão como apoio ao piano e símbolos de partitura quando esclarecerem a ação. Distinguir encurtar, suavizar e retirar ataques por mudanças visuais específicas.",
+          "preferencia": "Usar quadros sucessivos com causa e efeito. Reduzir a dependência de blocos e painéis."
+        }
+      ]
     }
   ]
 }
