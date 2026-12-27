@@ -405,6 +405,23 @@
           "preferencia": "Comparar com o padrão anterior, esclarecer o número de ataques por compasso e mostrar quando cada mão toca."
         }
       ]
+    },
+    {
+      "data": "2026-12-26",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia 1",
+      "avaliacaoGeral": "A prévia de acompanhamento precisa incluir a melodia audível.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Apresentar piano e guia melódica juntos na prévia principal.",
+          "preferencia": "Na comparação de levadas, manter a mesma guia em flauta, trecho, andamento e volume. Reservar a base isolada para treino complementar."
+        }
+      ]
     }
   ]
 }
