@@ -490,6 +490,23 @@
           "preferencia": "Preservar a indicação das teclas, a seta de deslocamento e a comparação das duas mãos."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia visual Am–F v2",
+      "avaliacaoGeral": "Esclarecimento: o ajuste é exclusivamente na velocidade do movimento visual da explicação. Preservar a duração da explicação e da aula. Entregar roteiros em Markdown.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Acelerar deslocamentos de setas, realces e transições mantendo a fala, as pausas, os tempos musicais e a duração da explicação.",
+          "preferencia": "Movimento visual ágil, sem reduzir a duração do conteúdo didático."
+        }
+      ]
     }
   ]
 }
