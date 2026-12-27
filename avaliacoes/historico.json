@@ -507,6 +507,23 @@
           "preferencia": "Movimento visual ágil, sem reduzir a duração do conteúdo didático."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Montagens 1 e 2 de 8min36s e 12min47s",
+      "avaliacaoGeral": "Descartar as duas montagens como referência de aula. Preservar as fontes musicais. Antes de qualquer render, inclusive prévias, apresentar roteiro e quadros estáticos, informar custos e aguardar autorização explícita.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Reservar notas caindo para prática. Separar escuta, gesto, grade e tentativa. Comparar uma variável por vez, ocultar soluções no teste e mostrar as duas mãos no mesmo eixo. Auditar ocupação física das teclas antes de gravar.",
+          "preferencia": "Partir do som simples, experimentar mudança, explicar o efeito, praticar em voltas e retirar as pistas. Alterações musicais dependem de aprovação."
+        }
+      ]
     }
   ]
 }
