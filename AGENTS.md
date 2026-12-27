@@ -80,3 +80,7 @@ Para a linha vocal, considere a variante experimental ROSVOT em componentes/audi
 - Quando um conceito abstrato se beneficiar de visualização, considere o percurso conceito → mecanismo/relações → representação → consequências. É uma heurística flexível; preserve o significado real, indique simplificações relevantes e não force metáforas que distorçam ou acrescentem complexidade.
 - Para reduzir sobrecarga, revele informação quando necessária, mantenha a que ainda cumpre função e retire apenas a que deixa de ajudar. Preserve visão geral, pistas de antecipação, tempo e informações simultâneas quando forem úteis; ajuste o ritmo à gravação final e à compreensão. Não aplique a progressão a todas as cenas.
 - Revise o benefício didático dos efeitos junto à amostra e ao resultado final; descarte ou simplifique técnicas sem ganho de compreensão. A aplicação é uma decisão contextual, aprovada como possibilidade, não como obrigação.
+
+## Piano • explicação das escolhas musicais
+
+No curso de piano, quando a escolha ajudar a montar outra levada, explicar por que aquela nota, aquele momento ou aquele silêncio funciona. Separar função harmônica, posição rítmica e preferência de arranjo. Demonstrar uma alternativa com a mesma frase e deixar o aluno julgar pelo ouvido. Evitar justificar cada tecla ou falar sobre a escuta. Preservar a preferência visual por fundo creme amarelado, roxo na direita e verde na esquerda, com contraste e rótulos.
