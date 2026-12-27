@@ -591,6 +591,22 @@
           "preferencia": "Comparação simultânea, teclado com profundidade, trajetória das notas e encontro das mãos no mesmo eixo rítmico."
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "curso": "piano",
+      "video": "aula-2-lugar-secreto",
+      "revisao": "Storyboard do arpejo v1",
+      "avaliacaoGeral": "Preservar paleta e explicar escolhas musicais ao longo da aula quando pertinente. Sem promoção de componentes ou autorização de vídeo.",
+      "componentes": [
+        {
+          "id": "instrumentos-teclado",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "preferencia": "No curso de piano, quando a escolha ajudar a montar outra levada, explicar por que aquela nota, aquele momento ou aquele silêncio funciona. Separar função harmônica, posição rítmica e preferência de arranjo. Demonstrar uma alternativa com a mesma frase e deixar o aluno julgar pelo ouvido. Evitar justificar cada tecla ou falar sobre a escuta. Preservar a preferência visual por fundo creme amarelado, roxo na direita e verde na esquerda, com contraste e rótulos."
+        }
+      ]
     }
   ]
 }
