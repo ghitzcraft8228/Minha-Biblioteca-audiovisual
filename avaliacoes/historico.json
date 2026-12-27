@@ -456,6 +456,23 @@
           "preferencia": "Repertório com melodia verificável e técnicas aplicadas diretamente às frases reais."
         }
       ]
+    },
+    {
+      "data": "2026-12-26",
+      "curso": "piano",
+      "video": "aula-2-levadas-sincopadas",
+      "revisao": "prévia 3",
+      "avaliacaoGeral": "Rejeitada a escolha de música externa ao repertório aprovado.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": null,
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Consultar o acervo de repertório e a biblioteca de partituras antes de escolher uma música ou substituí-la; restringir a seleção ao repertório aprovado, salvo autorização explícita.",
+          "preferencia": "Prioridade para repertório previamente selecionado, dificuldade harmônica adequada, técnica-alvo e fonte musical verificável."
+        }
+      ]
     }
   ]
 }
