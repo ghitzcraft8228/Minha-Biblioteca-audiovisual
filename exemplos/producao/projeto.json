@@ -1,0 +1,12 @@
+{
+  "versao": 1,
+  "id": "demonstracao-neutra",
+  "titulo": "Uma relação explicada visualmente",
+  "formato": {"largura": 1920, "altura": 1080, "fps": 30},
+  "audio": {"modo": "sem-audio"},
+  "direcao": "Escolher estilo e composição segundo a finalidade; não há paleta obrigatória.",
+  "cenas": [
+    {"id":"apresentar","objetivo":"Estabelecer os dois elementos e suas diferenças.","ferramenta":"Remotion ou HTML/CSS","duracao":4,"arquivo":"cenas/01.mp4","componentes":["motion-graphics"]},
+    {"id":"demonstrar","objetivo":"Mostrar visualmente a relação e o resultado da mudança.","ferramenta":"Manim ou outra técnica adequada","duracao":6,"arquivo":"cenas/02.mp4","componentes":[]}
+  ]
+}

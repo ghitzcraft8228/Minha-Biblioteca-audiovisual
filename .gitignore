@@ -9,3 +9,10 @@ exports/
 *.wav
 *.mp3
 .DS_Store
+
+# Projetos locais e ambientes isolados
+projetos/
+privado/
+.ambientes/
+.venv/
+*.m4a

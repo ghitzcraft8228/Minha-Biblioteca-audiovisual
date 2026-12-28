@@ -84,3 +84,11 @@ Para a linha vocal, considere a variante experimental ROSVOT em componentes/audi
 ## Piano • explicação das escolhas musicais
 
 No curso de piano, quando a escolha ajudar a montar outra levada, explicar por que aquela nota, aquele momento ou aquele silêncio funciona. Separar função harmônica, posição rítmica e preferência de arranjo. Demonstrar uma alternativa com a mesma frase e deixar o aluno julgar pelo ouvido. Evitar justificar cada tecla ou falar sobre a escuta. Preservar a preferência visual por fundo creme amarelado, roxo na direita e verde na esquerda, com contraste e rótulos.
+
+
+## Infraestrutura reproduzível de produção
+
+- Consulte producao/README.md para diagnosticar o ambiente, criar manifestos de projeto, planejar cenas e verificar clipes. Prefira reaproveitar configurações e componentes testados em vez de reinstalar ou reimplementar sem necessidade.
+- Padronize contratos, dependências e inspeção técnica, não aparência ou estratégias didáticas. A ferramenta, a linguagem visual e a estrutura de cada cena são decididas por seu objetivo. Nenhum modelo é obrigatório.
+- Os comandos doctor, novo, validar, planejar e preflight não geram vídeo. **Antes de qualquer renderização, inclusive prévia ou protótipo em vídeo, aguarde aprovação explícita específica do usuário.** O comando render --aprovado só pode ser acionado depois dessa aprovação. Nunca interpretar um pedido amplo de material como permissão para gastar créditos ou renderizar prévias.
+- A infraestrutura de montagem não substitui o renderizador de cada cena nem a revisão visual/auditiva. Documente as ferramentas efetivamente usadas, testes e pendências. Preserve as versões aprovadas.

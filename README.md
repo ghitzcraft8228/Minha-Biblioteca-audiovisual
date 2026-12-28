@@ -13,7 +13,7 @@ Biblioteca reutilizável de componentes para produzir animações e videoaulas c
 - [Direção, revisão e aperfeiçoamento contínuo](docs/revisao-de-producao.md): planejar pelo objetivo da cena, prototipar, comparar técnicas quando útil, revisar, corrigir, exportar e registrar aprendizados reutilizáveis sem engessar estilos.
 - Catálogo, instruções de uso para agentes, critérios de qualidade, exemplo e testes automatizados.
 
-**Importante:** a versão inicial contém a lógica dos componentes, não modelos 3D, imagens finais, renderizador de MP4 ou biblioteca de sons. A aparência deverá ser criada e aprovada antes de virar um recurso visual definitivo. As categorias marcadas como planejadas são espaços organizados para futuras contribuições.
+**Importante:** a versão inicial contém a lógica dos componentes, não modelos 3D, imagens finais, motor integrado de animação de cenas ou biblioteca de sons. A aparência deverá ser criada e aprovada antes de virar um recurso visual definitivo. As categorias marcadas como planejadas são espaços organizados para futuras contribuições.
 
 ## Usar no Codex
 1. Abra este repositório como projeto.
@@ -22,6 +22,16 @@ Biblioteca reutilizável de componentes para produzir animações e videoaulas c
 4. Se faltar uma aparência ou função, peça para criar uma variante sem apagar o que já está aprovado.
 5. Valide amostras críticas, revise a produção e confira o arquivo final conforme [o processo de revisão](docs/revisao-de-producao.md). Corrija antes da entrega e registre aprendizados recorrentes no histórico.
 6. Após aprovação, registre a nova versão no catálogo, preserve os testes e salve a mudança no Git.
+
+## Infraestrutura de produção (experimental)
+
+Consulte [producao/README.md](producao/README.md). Diagnóstico de ambiente, criação de projeto, manifesto de cenas, planejamento e preflight sem gerar vídeo. A montagem local de clipes prontos via FFmpeg é opcional e exige aprovação específica para renderização. A infraestrutura é compartilhada; direção de arte, estratégias didáticas e renderizadores são escolhidos por cena, não impostos pelo sistema.
+
+```sh
+npm run producao -- doctor
+npm run producao -- planejar exemplos/producao
+npm run producao -- novo projetos/meu-projeto
+```
 
 ## Testes locais
 Requer Node.js 20+ para a lógica; não precisa instalar pacotes.
@@ -48,6 +58,8 @@ componentes/
   audio/
   modelos-de-video/
 nucleo/
+producao/
+recursos/vozes/
 exemplos/
 tests/
 docs/

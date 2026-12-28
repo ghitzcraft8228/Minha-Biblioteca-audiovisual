@@ -274,6 +274,15 @@
       "documentacao": "docs/direcao-de-arte.md",
       "demo": "exemplos/direcao-de-arte/composicao.html",
       "testes": "tests/direcao-de-arte.test.js"
+    },
+    {
+      "id": "infra-producao",
+      "nome": "Infraestrutura de produção",
+      "caminho": "producao",
+      "status": "experimental",
+      "descricao": "Diagnóstico e instalação seletiva, manifesto independente de estilo, planejamento por cena, montagem FFmpeg de clipes prontos e verificações técnicas. Renderização apenas com aprovação explícita. A integração de renderizadores de cena segue contextual.",
+      "versao": "0.1.0",
+      "demo": "exemplos/producao/projeto.json"
     }
   ],
   "ferramentas_externas": [
