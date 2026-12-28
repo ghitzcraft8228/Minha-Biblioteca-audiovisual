@@ -3,6 +3,7 @@
 Biblioteca reutilizável de componentes para produzir animações e videoaulas com ChatGPT e Codex. **A organização é pela função, nunca pelo estilo.** Teclado, bateria e violão podem receber versões 2D, 2.5D, 3D ou outras aparências conforme cada projeto.
 
 ## O que já existe
+- [Ícones financeiros ilustrados](componentes/elementos-financeiros/variantes/ilustrados): nove SVGs aprovados, transparentes e personalizáveis para explicações e animações de dinheiro, reserva, instituições e patrimônio.
 - [Narração PT-BR com clonagem local no Qwen3-TTS Base](componentes/audio/variantes/qwen-clonagem-pt-br): versão expressiva da voz clonada (ICL com transcrição) aprovada como preferência quando houver referência autorizada, sem créditos de TTS. Mantenha a referência e os áudios privados; revise interpretação e pronúncia antes de sincronizar.
 - No curso de piano, use exclusivamente Qwen3-TTS-12Hz-1.7B-Base local em ICL com a referência expressiva autorizada e transcrição fiel. Se indisponível ou reprovado na revisão, informe a pendência e preserve a montagem. Não use outra voz, nem provisoriamente.
 - Um núcleo de tempo e eventos sincronizáveis com vídeo e áudio.
@@ -50,6 +51,7 @@ componentes/
     bateria/
     violao/
   motion-graphics/
+  elementos-financeiros/
   direcao-de-arte/
   transicoes/
   legendas/

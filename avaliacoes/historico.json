@@ -607,6 +607,23 @@
           "preferencia": "No curso de piano, quando a escolha ajudar a montar outra levada, explicar por que aquela nota, aquele momento ou aquele silêncio funciona. Separar função harmônica, posição rítmica e preferência de arranjo. Demonstrar uma alternativa com a mesma frase e deixar o aluno julgar pelo ouvido. Evitar justificar cada tecla ou falar sobre a escuta. Preservar a preferência visual por fundo creme amarelado, roxo na direita e verde na esquerda, com contraste e rótulos."
         }
       ]
+    },
+    {
+      "data": "2026-12-28",
+      "curso": "geral",
+      "video": "introducao-investimentos",
+      "revisao": "Seleção de referências visuais",
+      "avaliacaoGeral": "Seleção aprovada para reutilização na biblioteca audiovisual; governo e lojas excluídos.",
+      "componentes": [
+        {
+          "id": "elementos-financeiros",
+          "variante": "ilustrados",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": null,
+          "preferencia": "Manter carteira, nota, banco normal/em falência, moeda e pilha, pote vazio/com reserva e edifício. Não incluir governo nem lojas nesta variante."
+        }
+      ]
     }
   ]
 }

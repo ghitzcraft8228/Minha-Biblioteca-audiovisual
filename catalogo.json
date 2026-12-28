@@ -283,6 +283,26 @@
       "descricao": "Diagnóstico e instalação seletiva, manifesto independente de estilo, planejamento por cena, montagem FFmpeg de clipes prontos e verificações técnicas. Renderização apenas com aprovação explícita. A integração de renderizadores de cena segue contextual.",
       "versao": "0.1.0",
       "demo": "exemplos/producao/projeto.json"
+    },
+    {
+      "id": "elementos-financeiros",
+      "nome": "Elementos financeiros",
+      "caminho": "componentes/elementos-financeiros",
+      "status": "aprovado",
+      "descricao": "Ícones vetoriais reutilizáveis de dinheiro, instituições, reserva e patrimônio; visual configurável.",
+      "versao": "0.1.0",
+      "variantes": [
+        {
+          "id": "ilustrados",
+          "nome": "Ícones financeiros ilustrados",
+          "versao": "0.1.0",
+          "status": "aprovado",
+          "caminho": "componentes/elementos-financeiros/variantes/ilustrados",
+          "documentacao": "componentes/elementos-financeiros/variantes/ilustrados/README.md",
+          "demo": "componentes/elementos-financeiros/variantes/ilustrados/exemplo.js",
+          "testes": "tests/icones-financeiros.test.js"
+        }
+      ]
     }
   ],
   "ferramentas_externas": [
