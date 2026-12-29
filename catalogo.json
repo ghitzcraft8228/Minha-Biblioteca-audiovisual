@@ -421,6 +421,25 @@
       "limites": "Modelo deve estar disponível localmente; precisa de CPU, memória e referência autorizada. Sotaque e pronúncia exigem revisão; não garante controle de emoção.",
       "status": "demonstracao_realizada",
       "exemplo": "componentes/audio/variantes/qwen-clonagem-pt-br"
+    },
+    {
+      "nome": "Anime.js",
+      "repositorio": "https://github.com/juliangarnier/anime",
+      "documentacao": "https://animejs.com/documentation/svg/",
+      "uso": "Transformações SVG, desenho progressivo e trajetórias para representar mudanças de estado com continuidade visual.",
+      "licenca": "MIT; conferir a versão antes de incorporar.",
+      "status": "referenciado",
+      "curadoria": "Referência aprovada para manter em 2026-12-29; implementação e testes pendentes."
+    }
+  ],
+  "referencias_visuais": [
+    {
+      "nome": "MyTutoring Motion Graphics",
+      "url": "https://www.behance.net/gallery/229963197/Ed-Tech-Explainer-video-Motion-graphics-Animated-Video",
+      "uso": "Inspiração para composição de quadros, personagens e objetos interagindo em explicações, evitando excesso de caixas.",
+      "licenca": "Não confirmada; somente inspiração, sem copiar assets.",
+      "status": "referencia_aprovada",
+      "data": "2026-12-29"
     }
   ]
 }
