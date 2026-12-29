@@ -624,6 +624,47 @@
           "preferencia": "Manter carteira, nota, banco normal/em falência, moeda e pilha, pote vazio/com reserva e edifício. Não incluir governo nem lojas nesta variante."
         }
       ]
+    },
+    {
+      "data": "2026-12-29",
+      "curso": "geral",
+      "video": "laboratorio-audiovisual-fase-3-html",
+      "revisao": "0.1.0",
+      "avaliacaoGeral": "Avaliação explícita de cinco demonstrações HTML. Somente transformação de formas e desenho progressivo aprovados como componentes reutilizáveis; trajetória descartada, cenário e personagem precisam de revisão.",
+      "componentes": [
+        {
+          "id": "motion-graphics",
+          "variante": "animejs-morph-draw",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "Configurar transformação de formas com velocidade visual 1,5× e curva rápida no início (outExpo). Manter desenho progressivo.",
+          "preferencia": "Preset visual da transformação; preservar a sincronização musical e da locução."
+        },
+        {
+          "id": "motion-graphics",
+          "variante": "movimento-por-trajetorias-laboratorio",
+          "versao": "0.1.0",
+          "decisao": "reprovado",
+          "ajuste": "Descartar a demonstração avaliada.",
+          "preferencia": null
+        },
+        {
+          "id": "cenarios",
+          "variante": "cenario-em-camadas-laboratorio",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Preservar o conceito do estúdio e passeio de câmera; melhorar consideravelmente a representação dos móveis, principalmente próximos da câmera.",
+          "preferencia": null
+        },
+        {
+          "id": "direcao-de-arte",
+          "variante": "personagem-e-objeto-laboratorio",
+          "versao": "0.1.0",
+          "decisao": "melhorar",
+          "ajuste": "Redesenhar personagem, orientação da face, braço, mão e dedos; corrigir movimentos estranhos. Preservar a ideia de contato com objeto que provoca resposta.",
+          "preferencia": null
+        }
+      ]
     }
   ]
 }
