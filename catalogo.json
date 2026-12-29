@@ -165,7 +165,18 @@
       "status": "logica_testavel",
       "descricao": "Progresso, interpolação e curvas reutilizáveis; presets por função, relógio musical protegido, golpe ancorado no ataque, entradas escalonadas e repouso visual ajustável.",
       "versao": "0.3.0",
-      "variantes": [],
+      "variantes": [
+        {
+          "id": "animejs-morph-draw",
+          "nome": "Transformação de formas e desenho progressivo",
+          "versao": "0.1.0",
+          "status": "aprovado",
+          "caminho": "componentes/motion-graphics/variantes/animejs-morph-draw",
+          "demo": "componentes/motion-graphics/variantes/animejs-morph-draw/demo.html",
+          "documentacao": "componentes/motion-graphics/variantes/animejs-morph-draw/README.md",
+          "preferencia": "Transformação: velocidade visual 1,5× e curva outExpo, rápida no início. Desenho progressivo: manter a demonstração aprovada."
+        }
+      ],
       "documentacao": "docs/movimentos.md",
       "demo": "exemplos/movimentos.js",
       "testes": "tests/movimentos.test.js"
@@ -428,8 +439,9 @@
       "documentacao": "https://animejs.com/documentation/svg/",
       "uso": "Transformações SVG, desenho progressivo e trajetórias para representar mudanças de estado com continuidade visual.",
       "licenca": "MIT; conferir a versão antes de incorporar.",
-      "status": "referenciado",
-      "curadoria": "Referência aprovada para manter em 2026-12-29; implementação e testes pendentes."
+      "status": "demonstracao_realizada",
+      "curadoria": "Anime.js 4.2.2 executado em HTML local; transformação de formas e desenho progressivo aprovados. Versão avaliada da trajetória rejeitada; não implica rejeição da API. Outros recursos exigem demonstração e avaliação.",
+      "exemplo": "componentes/motion-graphics/variantes/animejs-morph-draw/demo.html"
     }
   ],
   "referencias_visuais": [
