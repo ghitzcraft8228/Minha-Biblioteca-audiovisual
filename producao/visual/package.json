@@ -1,0 +1,11 @@
+{
+  "name": "biblioteca-audiovisual-visual",
+  "private": true,
+  "engines": { "node": ">=22.19.0" },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "hyperframes": "0.10.82",
+    "playwright": "1.62.1",
+    "three": "0.188.0"
+  }
+}

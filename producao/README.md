@@ -4,11 +4,8 @@ Padronize o ambiente, os contratos, a sincronização e a exportação, **não a
 
 ## Preparar e planejar (sem render)
 
-- Node.js 20+, FFmpeg e FFprobe no PATH para montagem; Python 3 é opcional para áudio e ferramentas Python.
-- O núcleo não tem pacotes npm. Para diagnosticar as ferramentas reais:
-  `npm run producao -- doctor`.
-- Em Linux/macOS, `bash producao/preparar.sh base` verifica Node e ferramentas de base; instale o que faltar via gerenciador do ambiente. Não modifica o sistema.
-- Perfil opcional de instalação isolada: `bash producao/preparar.sh whisper` instala as dependências já listadas da variante Whisper em .ambientes/whisper, quando houver rede para pacotes. Não baixa pesos. A instalação requer autorização para baixar dependências; não use por padrão. Qwen, ROSVOT e transcrição musical seguem seus próprios READMEs e ambientes; demais renderizadores ainda não possuem instalação integrada.
+- O núcleo usa Node.js 20+. Para montagem local, instale FFmpeg e FFprobe. Confira as ferramentas básicas com `bash producao/preparar.sh base` ou `npm run producao -- doctor`.
+- Para o ambiente audiovisual do Codex, siga [ambiente-codex.md](ambiente-codex.md). Ele descreve os perfis versionados, as dependências nativas, as fontes e os testes técnicos sem exportação de vídeo.
 - `npm run producao -- novo projetos/identificador` cria uma pasta nova local, sem arquivos de mídia e sem estética pré-definida. O diretório projetos/ não vai para o Git por padrão.
 - Preencha projeto.json com o roteiro de montagem (cenas, objetivos, ferramenta, componentes/versões, formato, duração e caminhos).
 - `npm run producao -- validar projetos/identificador`: valida campos e estrutura.
