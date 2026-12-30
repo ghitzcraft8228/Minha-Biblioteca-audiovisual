@@ -9,7 +9,7 @@ bash producao/verificar.sh codex
 
 O perfil `codex` instala HTML/3D, inspeção no navegador, o exemplo de leitura de violão, MIDI/áudio e as fontes previstas pelos componentes. Os pacotes JS vêm dos lockfiles com `npm ci`. Os ambientes Python são sincronizados pelo `uv` com versões e hashes fixos. Os pacotes Python foram verificados em Linux x86-64 com CPython 3.12. As fontes vêm de uma revisão fixa do repositório Google Fonts, com os textos OFL preservados em `.ambientes/fontes`.
 
-Configure o ambiente reutilizável do Codex Cloud com este repositório e execute o comando de preparação no **Install script** a partir da raiz do checkout. Aponte o ambiente para uma revisão que contenha estes arquivos. Use o comando de verificação para conferir a instalação em uma nova sessão. Uma instalação feita apenas na sessão atual fica disponível nela. Os diretórios `.ambientes/` e `node_modules/` são locais e podem ser recriados.
+Em chats do Codex com acesso ao checkout e ao terminal, o [AGENTS.md](../AGENTS.md) orienta o agente a preparar e verificar o perfil ao iniciar trabalho audiovisual. Para executar a preparação também na inicialização de um ambiente Cloud salvo, use os dois comandos no **Install script** a partir da raiz do checkout. Em ambos os casos, o checkout deve conter esta configuração. Os diretórios `.ambientes/` e `node_modules/` são locais e podem ser recriados.
 
 ### Dependências do ambiente
 

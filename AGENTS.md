@@ -12,6 +12,12 @@
 - Todo novo componente deve ter README, configuração de exemplo, testes quando aplicáveis, descrição de variantes, origem dos assets e atualização do catálogo. Mantenha o repositório livre de segredos e exports pesados.
 - Teste a lógica antes de concluir; para um vídeo, confira enquadramento, legibilidade, sincronização, continuidade, ensino e áudio na exportação final.
 
+## Preparação automática no Codex
+
+- Em uma sessão com checkout e terminal, prepare o ambiente antes da primeira tarefa que execute ou inspecione componentes audiovisuais. Na raiz do repositório, execute `bash producao/preparar.sh codex && bash producao/verificar.sh codex` uma vez por sessão. Faça isso na própria sessão, sem delegar a instalação ao usuário. Os scripts usam as versões fixadas no checkout e reaproveitam os caches locais. Para diagnóstico básico, use `bash producao/verificar.sh base`.
+- Se a tarefa precisar de Remotion, confira a elegibilidade da licença e execute `bash producao/preparar.sh remotion && bash producao/verificar.sh remotion` após o perfil Codex. Para a variante de legendas Whisper, execute `bash producao/preparar.sh whisper && bash producao/verificar.sh whisper` quando pertinente. Para componentes Python que usam fontes, aplique os caminhos de `PIANO_FONTS`, `FONTE_NORMAL` e `FONTE_FORTE` descritos em [producao/ambiente-codex.md](producao/ambiente-codex.md).
+- Se a preparação falhar, leia o erro e o guia do ambiente, resolva o que for possível no checkout e informe o pré-requisito exato que faltar. Considere a ferramenta disponível apenas após verificar o perfil. A preparação usa pacotes e recursos públicos, sem pesos de modelos ou serviços pagos. A verificação não exporta vídeo. Qualquer renderização exige aprovação explícita para a produção.
+
 ## Seleção de ferramentas para vídeos
 
 - Antes do storyboard, consulte `ferramentas_externas` em `catalogo.json` como repertório de opções. A consulta é obrigatória quando houver acesso; o uso de qualquer ferramenta específica não é. Selecione por cena conforme qualidade, necessidade, custo, disponibilidade e compatibilidade; reutilize componentes compatíveis. Uma ferramenta catalogada, testada ou preferida não é uma dependência obrigatória de toda produção. Use outra ferramenta ou solução local mais simples quando adequada; quando o usuário solicitar uma ferramenta explicitamente para uma produção, respeite o pedido e informe se houver impedimento.
