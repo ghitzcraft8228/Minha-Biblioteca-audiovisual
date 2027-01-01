@@ -697,6 +697,23 @@
       "revisao": "expressões do narrador",
       "avaliacaoGeral": "Simplificar os traços do rosto em pixel art, reduzir o volume dos cachos e usar preto na gola e nas mangas. Alternar gestos e expressões conforme as falas. Manter o narrador pequeno nas áreas livres.",
       "componentes": []
+    },
+    {
+      "data": "2027-01-01",
+      "curso": "geral",
+      "video": "teste-referencia-qwen-pt-br",
+      "revisao": "Comparação A/B de referências em ICL",
+      "avaliacaoGeral": "Preferência pela amostra A (calma) neste teste de clonagem local. Sem alteração automática de padrões por curso.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": "qwen-clonagem-pt-br",
+          "versao": "0.1.0",
+          "decisao": "manter",
+          "ajuste": null,
+          "preferencia": "Na comparação com o mesmo texto, a interpretação calma (A) foi preferida à expressiva (B)."
+        }
+      ]
     }
   ]
 }
