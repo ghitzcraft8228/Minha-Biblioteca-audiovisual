@@ -251,12 +251,12 @@
         },
         {
           "id": "qwen-clonagem-pt-br",
-          "nome": "Narração PT-BR com voz clonada local — interpretação expressiva",
+          "nome": "Narração PT-BR com voz clonada local — versão A (calma)",
           "versao": "0.1.0",
           "status": "aprovado",
           "caminho": "componentes/audio/variantes/qwen-clonagem-pt-br",
           "demo": "componentes/audio/variantes/qwen-clonagem-pt-br/gerar.py",
-          "preferencia": "No curso de piano, use exclusivamente Qwen3-TTS-12Hz-1.7B-Base local em ICL com a referência expressiva autorizada e transcrição fiel. Se indisponível ou reprovado na revisão, informe a pendência e preserve a montagem. Não use outra voz, nem provisoriamente. Versão expressiva aprovada: ICL (referência privada autorizada + transcrição fiel), com entonação, pausas e ênfases naturais. X-vector é alternativa. Usar quando houver narração e revisar cada trecho."
+          "preferencia": "A versão A (calma) é a voz padrão de todas as videoaulas narradas, inclusive piano, violão e bateria de mesa. Usar Qwen3-TTS-12Hz-1.7B-Base local em ICL com a gravação original autorizada da versão A e a transcrição fiel. Revisar cada trecho antes de sincronizar. No piano o uso é exclusivo. Em caso de indisponibilidade ou reprovação, preservar a montagem sem voz substituta."
         }
       ]
     },

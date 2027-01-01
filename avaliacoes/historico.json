@@ -714,6 +714,23 @@
           "preferencia": "Na comparação com o mesmo texto, a interpretação calma (A) foi preferida à expressiva (B)."
         }
       ]
+    },
+    {
+      "data": "2027-01-01",
+      "curso": "geral",
+      "video": "teste-referencia-qwen-pt-br",
+      "revisao": "Aprovação para todas as videoaulas",
+      "avaliacaoGeral": "A versão A (calma) substitui a referência expressiva como padrão para todos os cursos, inclusive piano.",
+      "componentes": [
+        {
+          "id": "audio",
+          "variante": "qwen-clonagem-pt-br",
+          "versao": "0.1.0",
+          "decisao": "aprovado",
+          "ajuste": "Preservar a exclusividade do Qwen local no piano e a privacidade da referência.",
+          "preferencia": "A versão A (calma) é a voz padrão de todas as videoaulas narradas, inclusive piano, violão e bateria de mesa. Usar Qwen3-TTS-12Hz-1.7B-Base local em ICL com a gravação original autorizada da versão A e a transcrição fiel. Revisar cada trecho antes de sincronizar."
+        }
+      ]
     }
   ]
 }
