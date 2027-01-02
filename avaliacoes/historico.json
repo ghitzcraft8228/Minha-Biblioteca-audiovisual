@@ -731,6 +731,23 @@
           "preferencia": "A versão A (calma) é a voz padrão de todas as videoaulas narradas, inclusive piano, violão e bateria de mesa. Usar Qwen3-TTS-12Hz-1.7B-Base local em ICL com a gravação original autorizada da versão A e a transcrição fiel. Revisar cada trecho antes de sincronizar."
         }
       ]
+    },
+    {
+      "data": "2027-01-02",
+      "curso": "bateria",
+      "video": "Fundamentos e primeiras levadas",
+      "revisao": "entrega da aula narrada",
+      "avaliacaoGeral": "Dificuldade recorrente para abrir e baixar os arquivos no primeiro envio. A página de entrega ainda apontava para a versão anterior do vídeo e do player.",
+      "componentes": [
+        {
+          "id": "entrega",
+          "variante": "download",
+          "versao": null,
+          "decisao": "melhorar",
+          "ajuste": "Atualizar os destinos da página, separar reprodução de download e conferir o arquivo recebido contra a exportação final.",
+          "preferencia": "Entregar o download funcional desde o primeiro envio, com uma alternativa para celular."
+        }
+      ]
     }
   ]
 }

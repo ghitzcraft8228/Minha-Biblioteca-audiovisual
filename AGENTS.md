@@ -43,6 +43,13 @@
 
 - No curso de piano, use exclusivamente Qwen3-TTS-12Hz-1.7B-Base local em ICL com a referência A (calma) autorizada e transcrição fiel. Se indisponível ou reprovado na revisão, informe a pendência e preserve a montagem. Não use outra voz, nem provisoriamente.
 
+## Entrega de arquivos e downloads
+
+- Desde o primeiro envio, ofereça uma forma de **baixar** a versão final e outra de **abrir** o conteúdo quando aplicável. Use anexos ou links compatíveis com o cliente. Inclua o arquivo do workspace e evite depender só de caminhos internos. No Codex Cloud, se disponível, ofereça uma página privada com botão de download, reprodução e alternativa para falhas no celular. Indique se o acesso exige a mesma conta ou depende do ambiente.
+- A cada revisão, confira os destinos do vídeo, do player e dos materiais. Substitua referências antigas, inclusive na página já entregue. Derive o tamanho do arquivo atual e evite servir versões em cache. Preserve a privacidade das mídias, sem publicar arquivos pessoais no Git ou em serviços externos.
+- **Antes de enviar**, clique nos links de entrega, teste reprodução e avanço, baixe o arquivo inteiro e confira a integridade contra a exportação final. Teste também a alternativa. Um arquivo local válido ou uma resposta HTTP 200 isolada são insuficientes. Siga a [verificação de entrega](docs/revisao-de-producao.md#verificação-de-entrega).
+- Se algo falhar, corrija e repita o teste antes de reenviar. Se a autenticação ou o dispositivo impedir a conferência completa, indique o que foi verificado e ofereça a alternativa disponível. Nunca apresente um link temporário como armazenamento permanente.
+
 ## Avaliação de cada vídeo
 
 1. Antes do roteiro, consulte avaliacoes/historico.json. Aplique as decisões mais recentes do curso e da variante correspondente. O pedido atual tem prioridade. Não transfira preferências entre cursos sem indicação explícita.

@@ -45,6 +45,19 @@ Use critérios aplicáveis à cena. Priorize erros factuais, sincronismo, legibi
 4. Na entrega, explique brevemente o que foi verificado, o que foi corrigido e limitações reais. Siga [o histórico de avaliações](../avaliacoes/README.md) para receber as preferências do usuário, sem bloquear a entrega.
 5. Se a correção for recorrente ou reutilizável, converta-a em aprendizado: registre contexto, causa, solução, quando aplicar e quando não aplicar. Se for comportamento determinístico, considere código/teste; se for uma decisão de direção ou estilo, documente como critério ou possibilidade. Consulte o histórico antes de generalizar. Só promova uma variante à aprovada com autorização explícita; manter protótipos experimentais e versões anteriores. Não transforme correção isolada em regra global.
 
+## Verificação de entrega
+
+1. Abra a página pelo endereço destinado ao usuário, se a sessão permitir. Teste a tela estreita, o botão de download e o player. Para vídeos narrados, ouça a abertura, avance até perto do final e confira a versão do áudio e das legendas.
+2. Para MP4 em servidor próprio, use uma rota de reprodução com `video/mp4` e suporte a intervalos de bytes. Use outra rota para baixar com `Content-Disposition: attachment`, nome de arquivo e tamanho corretos. Em ambiente com retomada automática, registre o serviço de forma que volte ao despertar. Restrinja o acesso aos arquivos da entrega.
+3. Compare os bytes baixados com o arquivo final. Para rotas HTTP diretas sob seu controle, rode o comando abaixo no diretório da biblioteca. Substitua os argumentos pelo arquivo e pelos endereços reais. O último argumento é opcional e verifica o início e o fim do MP4 com respostas 206.
+
+   ```sh
+   node producao/verificar-entrega.mjs "$ARQUIVO" "$URL_DOWNLOAD" "$URL_MP4"
+   ```
+
+   O teste lê o arquivo local e baixa uma cópia em fluxo para conferir tamanho e SHA-256. Ele rejeita redirecionamentos e não envia credenciais. Para portais autenticados, teste as rotas na origem autorizada e informe se a etapa de login do usuário ficou fora do teste.
+4. Confirme que a alternativa também funciona. Se o cliente limitar arquivos grandes, uma opção é baixar em partes e montar o arquivo no navegador. O resultado precisa ser idêntico ao original. Após qualquer correção, repita a verificação na versão que será entregue.
+
 ## Registro de revisão (modelo enxuto, adaptar ao projeto)
 
 - Cena/tempo e objetivo:
